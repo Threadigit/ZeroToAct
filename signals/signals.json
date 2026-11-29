@@ -32,6 +32,180 @@
   "signals": [
     {
       "number": null,
+      "slug": "the-market-repriced-a-person",
+      "title": "The Market Repriced a Person",
+      "seoTitle": "The Market Repriced a Person",
+      "seoDesc": "A board gave one man his job back and the company added close to a trillion dollars in a session. Three days later the Bank of England priced what the industry owes.",
+      "keywords": [
+        "Nvidia Jensen Huang reinstated",
+        "Bank of England Financial Stability Report November 2026",
+        "hyperscaler exposure",
+        "CBN MPC November 2026",
+        "Nigeria Treasury bill 16.60%",
+        "Dangote refinery allotment",
+        "October PCE inflation",
+        "Kenya reserves November 2026"
+      ],
+      "date": "2026-11-29",
+      "theme": "Capital",
+      "headlineClaim": "On Monday a board voted to give one man his job back, and the company he runs added close to a trillion dollars of market value in a single session. Nothing about the business changed that day. No contract was signed, no chip shipped, no debt retired. Three days later the Bank of England published its estimate of what the industry actually owes, and the number was just over four trillion dollars.",
+      "status": "published",
+      "lastTime": {
+        "of": "earnings-were-never-the-question",
+        "said": "That the weak joint in the AI build-out was its financing rather than its earnings, and that the market had begun charging a different price to fund it. Nvidia had reported a record quarter and fallen 23 percent; the reading was that the cost of capital, not the results, was setting the price.",
+        "verdict": "Half right",
+        "landed": "The mechanism held and the conclusion drawn from it did not. No financing fact changed this week: the Bank of England put hyperscaler potential exposure at just over $4 trillion on Thursday, and the index still rose 5.6 percent, its best week since April 2025. We described how the financing works and then wrote as though a financing problem would hold the price down. It did not, and we said nothing about how fast sentiment can run the other way. That is a gap in the reading rather than a rounding error."
+      },
+      "written": [
+        "Last week we argued the weak joint in the artificial intelligence build-out was its financing rather than its earnings. This week the market rose five and a half percent without touching the financing at all. Both of those can be true. One is a price. The other is a balance sheet. The gap between them is this week's story, and it runs through Lagos and Nairobi as surely as through New York.",
+        {
+          "h": "Where this landed"
+        },
+        "Three calls came due and one of them was wrong.",
+        "On the duration call, September onward. On 27 September we told naira investors to extend duration and expect the next auctions to clear materially lower. On 11 October we graded that right on direction and wrong on size, and said the trade was finished. On Wednesday the 364-day Treasury bill cleared 71 basis points higher. The trade is not finished. It has reversed. Anyone who locked a year of naira duration in October now holds paper that pays less than this week's auction, and we told them to do it.",
+        "On the instruction to Nigerian borrowers. We said sign nothing before Wednesday because the rate committee met Monday. The committee held on Tuesday and the bill market repriced upward on Wednesday. That was right, and right for the reason given.",
+        {
+          "h": "What a trillion dollars bought"
+        },
+        "The sequence matters more than the size.",
+        "On 11 November Nvidia filed an 8-K reporting that its board had accepted the resignation of Jen-Hsun Huang as President, Chief Executive Officer and board member, effective immediately. Colette Kress, Chief Financial Officer since 2013, became interim chief executive while keeping the finance role. Harvey Jones, a director since 1993, became Chair. The filing gave no reason for the resignation. On 17 November the company reported the largest quarter in its history. In the week that followed, the stock fell roughly 23 percent and the Nasdaq had its worst week since March 2020.",
+        "On 23 November the board voted unanimously to reinstate Huang as President, Chief Executive Officer and director, effective immediately. The release said the board was satisfied with his candour and his ability to lead, and that input from senior levels of the United States government led it to conclude the reinstatement poses no national security risk.",
+        "That phrasing is the board's. The reporting around it is more specific, and it is the part that changes what this week was. President Trump told CNBC he had spoken to the board directly and indirectly and that he changed their minds, saying he made the deal. Asked whether the previous week's market losses affected his view, he said probably so. CNBC's sources described the decision as sealed by a personal assurance from the President that Huang had not broken national security laws. Nvidia's new chair had said days earlier that the board did not intend to reinstate him. Senator Warren has asked for transparency about how that input bore on the decision.",
+        "So the market was told nothing about why he left, was told why he returned, and paid about a trillion dollars for the second announcement. What it repriced was not only a person. It was the resolution of a political problem, by political means, in a company slightly over half the index is now exposed to through the AI theme.",
+        "The stock rose 31.48 percent that day to close at $165.05, its best day in twenty-three years, restoring close to a trillion dollars of market capitalisation. The S&P 500 rose 4.74 percent to 7,238 and the Nasdaq Composite 6.51 percent to 24,090, both their best day since April 2025.",
+        "The apparatus around the decision is worth keeping. An investigation committee of independent directors, formed earlier, continues with independent counsel. A National Security and Export Control Committee of independent directors has been formed to oversee trade compliance and national security risk, and is engaging its own counsel. The company is searching for a Chief Compliance Officer whose remit covers the whole firm and who reports to the Nominating and Corporate Governance Committee rather than to management. That last detail is a governance change rather than a press line: a compliance function reporting to a board committee is structurally harder to overrule than one reporting to a product organisation.",
+        "The week did not run in one direction. On Wednesday Nvidia fell about 4 percent as Congress advanced new chip export measures, including the MATCH Act, which would push allied governments to match United States restrictions on chipmaking equipment sales to China and would have the Commerce Department impose controls after roughly 150 days if they do not. Reporting this week put three to four such measures on course for the fiscal 2027 defence authorisation bill.",
+        "For the week: the S&P 500 up 5.6 percent, its best since April 2025; the Nasdaq up 6.7 percent, its best in seven months; the Dow up 5.5 percent, its biggest since 2022. Nvidia finished about 19.9 percent higher, having given back roughly nine percent from Monday's close. The VIX fell by a third.",
+        "And underneath all of it, money got more expensive. October personal consumption expenditures, released Wednesday, put headline inflation at 3.8 percent against 3.6 in September, and core at 3.3 percent, above the 3.2 consensus and a three-year high. The one-year Treasury yield rose ten basis points and the two-to-ten-year curve flattened from 29 basis points to 23. A quarter-point rise on 9 December is now very nearly fully priced, with the probability of a hold down to the low single digits.",
+        "Equities had their best week in nineteen months while the bond market concluded borrowing costs are going up again. One of those two is wrong.",
+        {
+          "h": "London put a number on what did not change"
+        },
+        "On Thursday the Bank of England published its November Financial Stability Report. The Financial Policy Committee had agreed on 19 November to keep the countercyclical capital buffer at its neutral 2 percent, so the decision is not the news. The arithmetic is.",
+        "Internal Bank estimates put hyperscalers' total potential exposure, including debt and off-balance-sheet contractual commitments, at just over $4 trillion.",
+        {
+          "chart": {
+            "form": "bar",
+            "title": "Four AI financing numbers in one report, in $ trillions",
+            "note": "These measure different things and must never be added. In order: the Bank's own estimate of hyperscalers' potential exposure; J.P. Morgan on AI capex that alternative capital might fund; Morgan Stanley on data-centre capex that private credit might fund, which the Bank says is not directly comparable; and the size of the whole private credit market, for scale.",
+            "xLabel": "Measure",
+            "unit": "$",
+            "x": [
+              "Exposure",
+              "AI capex",
+              "Data centres",
+              "Credit market"
+            ],
+            "series": [
+              {
+                "name": "November 2026",
+                "values": [
+                  4.0,
+                  1.4,
+                  0.7,
+                  2.5
+                ]
+              }
+            ],
+            "source": "Bank of England, Financial Stability Report, November 2026. Potential exposure is the Bank's internal estimate; the J.P. Morgan and Morgan Stanley figures are quoted in the report as estimates of spending that could be financed by alternative capital and private credit respectively."
+          }
+        },
+        "A separate and much smaller number measures something else. Hyperscaler bond issuance is set to exceed $305 billion in 2026, around 8 percent of all global investment-grade issuance, and considerably more once chipmakers and data centre operators are counted. Borrowing across hyperscalers, data centre operators and other AI-infrastructure firms is almost double its 2025 level. That group now issues more debt than many individual sovereigns, the United Kingdom among them.",
+        "We separate these deliberately, because the Federal Reserve's November report set the same trap. Within days of it, figures were circulating that added its not-yet-commenced leases to its take-or-pay contracts and called the total a single pool of commitments not yet begun. It is not one pool, and the two halves behave differently under stress.",
+        "On valuation the Bank is measured rather than alarmed. The S&P 500's twelve-month forward price-to-earnings ratio stands at 18.9 times, down from 20.1 at the July report and roughly its ten-year average, though the Bank adds that this reflects consensus expectations for very strong earnings. Concentration is the sharper point: AI-related companies are slightly over half the S&P 500 by market value. The ten largest companies are 41 percent of it, which the Bank notes is broadly unchanged since July and slightly below the 42 percent high at the end of 2025. In Korea, Samsung and SK Hynix together are about half the KOSPI.",
+        "Read that next to Monday. If a little over half the index is exposed to one theme, and one company inside that theme can add a trillion dollars because a board changed its mind about a single person under political pressure, then key-person risk has stopped being a governance footnote. It is an index-level exposure that ordinary savers hold without choosing it.",
+        "Two findings travel further than the headlines did. The Committee treats the Middle East conflict as a protracted negative supply shock, with Brent at $92 against $75 at the July report and European spot gas at €81 a megawatt hour against roughly €46. That is an energy cost path, and it reaches Lagos and Nairobi through fuel and fertiliser before it reaches anyone through a share price.",
+        "And British households are steadier than the mood suggests, with one caveat the Bank is careful to include. Debt to income is around 130 percent against an average of 153 since 2000. Mortgage arrears are around 0.8 percent and consumer credit arrears around 1 percent, just below or close to long-run averages. But for a mortgagor rolling off a fixed rate over the next three years, the median projected increase in monthly repayments is now around £100, roughly double what the July report projected. The direction of travel is the thing to watch, not the level.",
+        {
+          "h": "Lagos spent the week bidding for its own savings"
+        },
+        "Nigeria had two large claims on the same pool of naira land in the same week, and the price of government money went up between them.",
+        "On Monday and Tuesday the Monetary Policy Committee held its 308th meeting and left the policy rate at 23 percent. The asymmetric corridor stayed at plus 50 and minus 300 basis points. The cash reserve requirement stayed at 45 percent for deposit money banks, 16 percent for merchant banks and 75 percent on non-TSA public sector deposits. Ten members attended and the communiqué records no vote split.",
+        "The disinflation is real and it is the fifth month of it. Headline inflation fell to 14.06 percent in October from 14.63, core to 10.78 from 12.95, food to 19.13 from 19.59. The composite purchasing managers index rose to 53.2. External reserves stood at $54.02 billion on 17 November, covering 10.26 months of imports.",
+        "The Committee held anyway, and named why: festive season and election-related spending could lift aggregate demand with upward pressure on prices. The next meeting is 22 and 23 February 2027. There is no scheduled Nigerian policy decision for three months.",
+        "On Wednesday the Treasury bill auction answered. The 91-day cleared at 16.00 percent, up 60 basis points. The 182-day cleared at 16.14, up 35. The 364-day cleared at 16.60, up 71, its highest since 9 September when it stood at 16.62. Against a ₦600 billion offer, subscriptions came to ₦882.77 billion and allotments to ₦713.29 billion, ₦113.29 billion more than planned. The debt office had cut the 364-day tranche to ₦400 billion and that tenor still drew about 90 percent of all bids.",
+        "This is the sentence that matters for anyone holding naira paper. Yields are rising while inflation is falling. That is not disinflation being rewarded. It is the market repricing how long it has to wait, and in a currency where the real policy rate is already near nine percent, waiting is expensive.",
+        "The second claim was equity. Also on Monday, the Securities and Exchange Commission approved the allotment for the Dangote Petroleum Refinery offer. The company offered 4.1 billion shares at ₦525, seeking roughly ₦2.15 trillion. Subscriptions came to approximately ₦5.85 trillion for 11.15 billion shares from 3,779,362 applicants. The approved allotment is about 5.196 billion shares, roughly ₦2.73 trillion or two billion dollars, 26.7 percent above the original offer. Aliko Dangote's holding falls from 87.3 percent to around 84. Listing on the Nigerian Exchange is expected in early December.",
+        "Put the two together. In one week Nigerian savers were asked for roughly ₦600 billion of government paper, and nearly three million of them applied for ten times that in refinery equity. Domestic capital is not scarce. It is being competed for, and the government just lost a round of that competition on price.",
+        "A smaller item belongs here because it continues a thread. Payaza, a Nigerian payments company, acquired the Ghana-founded commerce platform Seesail through its ShopAza arm this week, on undisclosed terms. Nigerian fintechs are still buying rather than being bought.",
+        {
+          "h": "Nairobi sat out the rally"
+        },
+        "Global risk appetite returned this week and almost none of it reached Kenya.",
+        "The Central Bank's weekly data for the week ended 26 November shows the Nairobi All Share Index down 2.37 percent, the NSE 20 down 1.83 and the NSE 25 down 2.71, with traded volume down 32.29 percent. That is the same week the S&P 500 had its best since April 2025.",
+        "The shilling held at 130.06 to the dollar. Interbank overnight money sat at 8.75 percent, in line with the policy rate the Committee left at 8.75 on 7 October, and commercial banks averaged 46.3 billion shillings of reserves above requirement. Domestic appetite for government paper remains heavy: a Treasury bill auction drew 48.04 billion shillings of bids against 28.0 billion offered.",
+        "Two things are moving the wrong way. Official reserves eased to $13.78 billion, or 5.5 months of import cover, against a statutory minimum of four. And Eurobond yields rose again, after an average rise of 41.52 basis points in the week to 19 November.",
+        "That is the whole Kenyan picture in one line. Money raised at home is cheap and abundant. Money raised abroad is getting dearer, and the buffer that would let Kenya ignore that is thinning. A rally in New York does not help with either.",
+        {
+          "h": "What actually happened this week"
+        },
+        "Monday 23 November. Nvidia's board unanimously reinstates Jensen Huang. The stock rises 31.48 percent to $165.05, its best day in twenty-three years. The S&P 500 rises 4.74 percent, the Nasdaq 6.51, both the best day since April 2025. Nigeria's SEC approves the Dangote refinery allotment. The Monetary Policy Committee begins its 308th meeting.",
+        "Tuesday 24 November. The Central Bank of Nigeria holds at 23 percent. The Nigerian Exchange All Share Index slips 0.32 percent. Anthropic closes at $81.91, below its $83 listing price.",
+        "Wednesday 25 November. October personal consumption expenditures come in at 3.8 percent headline and 3.3 core, the core above consensus and a three-year high. Nigeria's Treasury bill auction clears 60, 35 and 71 basis points higher. Nvidia falls about 4 percent as congressional chip export measures advance.",
+        "Thursday 26 November. The Bank of England publishes its Financial Stability Report, putting hyperscalers' total potential exposure at just over $4 trillion and keeping the countercyclical buffer at 2 percent. United States markets closed for Thanksgiving.",
+        "Friday 27 November. A shortened session. The Nasdaq closes at 24,129.50, the S&P 500 at 7,297.49, the Dow at 50,774.94. Anthropic rises 10.98 percent to $91.88, back above its listing price. For the week: S&P 500 up 5.6 percent, Nasdaq up 6.7, Dow up 5.5, Nvidia up about 19.9, the VIX down by a third."
+      ],
+      "method": "Written on 29 November 2026, covering 23 to 28 November. Background outside that window is dated where it appears: Huang's resignation on 11 November, Nvidia's results on 17 November, the buffer decision on 19 November, Kenyan Eurobond moves to 19 November, and Kenya's rate decision of 7 October.\n\nThree Bank of England figures measure different things and are not added. Just over $4 trillion is the Bank's internal estimate of hyperscalers' potential exposure, covering debt and off-balance-sheet commitments. $305 billion is actual 2026 hyperscaler bond issuance. The J.P. Morgan and Morgan Stanley figures are outside estimates of future spending private capital might fund, which the report says are not directly comparable.\n\nOn the Nvidia departure and return, three kinds of statement are kept apart. The 11 November filing gives no reason for the resignation. The 23 November release gives the board's reasons for the return. The account of the President's role is his own, given to CNBC, and the personal assurance about national security law is CNBC's sourcing rather than the company's statement. No cause for the departure is asserted and the reporting about it is not detailed here.\n\nThe Nigerian allotment of ₦713.29 billion falls within ₦10 million of the total allotted on 11 November against a different offer. Both are sourced; the near-identity is coincidence. The real policy rate of near nine percent is our own arithmetic, the policy rate less October headline inflation. The Dangote listing date is unconfirmed, with sources giving both 1 and 8 December.\n\nExchange data was not read. Nvidia's 31.48 percent gain, the $165.05 close, the value restored, the weekly index percentages and Friday's levels come from market reporting; Nigerian stop rates from reports of the auction rather than the CBN result sheet; Kenyan figures from a report of the weekly bulletin.\n\nThe 9 December FOMC meeting, the Dangote listing and the 22 and 23 February Nigerian MPC meeting are scheduled future events.",
+      "disclosure": [
+        "This edition discusses Nigerian legislation that would place designated fintechs under bank-style supervision, and names a company that is a Prembly client.",
+        "It also reports on the share price of Anthropic, which builds the model used in preparing this brief. Coverage is limited to listing terms and contemporaneous price reporting."
+      ],
+      "sources": [
+        {
+          "label": "Nvidia Corporation, board reinstates Jensen Huang as President, CEO and board director, 23 November 2026",
+          "url": "https://nvidianews.nvidia.com/"
+        },
+        {
+          "label": "CNBC, Trump sealed deal for Nvidia to rehire Jensen Huang as CEO",
+          "url": "https://www.cnbc.com/2026/11/23/trump-nvidia-jensen-huang.html"
+        },
+        {
+          "label": "CNBC, Nvidia reinstates Jensen Huang as CEO, stocks rally",
+          "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo-market-rally.html"
+        },
+        {
+          "label": "Bank of England, Financial Stability Report, November 2026",
+          "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026"
+        },
+        {
+          "label": "CNBC, PCE inflation report, October 2026",
+          "url": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html"
+        },
+        {
+          "label": "Nairametrics, Nigeria raises T-bill rates by 71bps to 16.60% after CBN policy rate hold at 23%",
+          "url": "https://nairametrics.com/2026/11/26/nigeria-raises-t-bill-rates-by-71bps-to-16-60-after-cbn-policy-rate-hold-at-23/"
+        },
+        {
+          "label": "Business Post, 364-day Nigerian Treasury bill rate rises to 16.60%",
+          "url": "https://businesspost.ng/economy/364-day-nigerian-treasury-bill-rate-rises-to-16-60/"
+        },
+        {
+          "label": "ThisDay, Dangote Refinery targets early December listing after SEC allotment",
+          "url": "https://www.thisdaylive.com/"
+        },
+        {
+          "label": "Yahoo Finance, Nasdaq marks best week in seven months as tech stocks rebound",
+          "url": "https://finance.yahoo.com/"
+        }
+      ],
+      "proveWrong": "The Federal Reserve, 9 December. We are treating this week's rally as sentiment rather than a change in the monetary outlook. If the Committee holds instead of raising, the rate path assumed here is wrong and the rally had a basis we failed to credit. Nvidia's price. If the stock holds above Monday's $165.05 close through December, the reinstatement carried information we treated as relief. It closed the week well below that level, which is the only evidence currently available. Nigeria's curve. If the next Treasury bill auction clears below Wednesday's stop rates, the 71 basis points was a reaction to the hold rather than a repricing, and the duration trade is paused rather than reversed. If it clears higher again, naira yields are rising into falling inflation, which is a different regime from the one we have described since September. The governance apparatus. We read the new board committees and the compliance search as a durable change in how Nvidia is run. If the investigation committee closes without published findings and the committees go quiet, it was reputation management and we overread it. Dangote's first fortnight. We read ₦5.85 trillion of subscriptions as evidence of domestic savings depth. If the shares trade below ₦525 in their first two weeks, what we saw was allocation scarcity rather than conviction.",
+      "nextMove": [
+        {
+          "who": "Career",
+          "do": "Key-person concentration now has a price on it, and the number is roughly a trillion dollars for twelve days. Ask the same question about yourself. If one named person is the reason you have your job, your contract, your biggest client or your next role, you are carrying the exposure the index carried this month without the diversification. Write down who that person is and build one relationship that does not route through them before the end of the year. This is not a finance-job instruction: a teacher with one head of department, a developer with one referring manager and a nurse with one agency contact all hold the same risk. There is also a specific opening. Nvidia is recruiting a Chief Compliance Officer who reports to a board committee rather than to management, and once Nigeria's amended banking law receives assent the designated fintechs will need the same function. Compliance that reports upward to a board is a different and scarcer job than compliance that reports sideways to a product team."
+        },
+        {
+          "who": "Business owners and operators",
+          "do": "Naira borrowing got more expensive this week and there is no scheduled policy decision until 22 February. Price any 2027 facility off 16.60 percent rather than off the 23 percent headline or off a cut you are hoping for, and get indicative terms in writing before December liquidity distorts the picture. In the United Kingdom and United States the instruction is the mirror image: a December rise is almost fully priced, so anything you intend to refinance in the first quarter should be quoted now rather than in January."
+        },
+        {
+          "who": "Investors",
+          "do": "This week was a price move, not a balance sheet move. The Bank of England published a four-trillion-dollar potential exposure estimate three days after the best week since April 2025, and neither fact cancels the other. Note also how uneven the rally was: the largest listing ever completed traded below its own offer price on Tuesday and closed Friday at $91.88. A rising index is not a rising market. And hold the governance point: if slightly over half the S&P 500 by value is tied to one theme, you own key-person risk whether or not you ever picked a technology stock."
+        }
+      ]
+    },
+    {
+      "number": null,
       "slug": "earnings-were-never-the-question",
       "title": "Earnings Were Never the Question",
       "seoTitle": "Earnings Were Never the Question",
