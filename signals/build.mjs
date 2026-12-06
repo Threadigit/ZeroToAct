@@ -276,15 +276,16 @@ const niceTicks = (lo, hi, count = 4) => {
   return out;
 };
 
-const fmt = (v, unit = '') => {
+const fmt = (v, unit = '', dp = null) => {
   const a = Math.abs(v);
   let s;
-  const trim = (n, dp) => String(Number(n.toFixed(dp)));
+  const trim = (n, d) => String(Number(n.toFixed(d)));
   if (a >= 1e12) s = trim(v / 1e12, 2) + 'tn';
   else if (a >= 1e9) s = trim(v / 1e9, a >= 1e10 ? 0 : 2) + 'bn';
   else if (a >= 1e6) s = trim(v / 1e6, 1) + 'm';
   else if (a >= 1000) s = v.toLocaleString('en-GB');
-  else s = String(Number(v.toFixed(2)));
+  // dp holds trailing zeros, so a rate series reads 16.60 beside 16.99.
+  else s = dp === null ? String(Number(v.toFixed(2))) : v.toFixed(dp);
   return unit === '%' ? s + '%' : unit ? unit + s : s;
 };
 
@@ -295,12 +296,12 @@ const chartTable = (c) => {
   if (c.form === 'split') {
     const total = c.series.reduce((a, s) => a + s.values[0], 0);
     const rows = c.series.map(s =>
-      `<tr><th scope="row">${esc(s.name)}</th><td>${esc(fmt(s.values[0], c.unit))}</td><td>${Math.round((s.values[0] / total) * 100)}%</td></tr>`).join('');
+      `<tr><th scope="row">${esc(s.name)}</th><td>${esc(fmt(s.values[0], c.unit, c.dp))}</td><td>${Math.round((s.values[0] / total) * 100)}%</td></tr>`).join('');
     return `<details class="sig-chart-data"><summary>Table of values</summary><table><caption>${esc(c.title)}</caption><thead><tr><th scope="col">${esc(c.xLabel || '')}</th><th scope="col">Amount</th><th scope="col">Share</th></tr></thead><tbody>${rows}</tbody></table></details>`;
   }
   const head = `<tr><th scope="col">${esc(c.xLabel || '')}</th>${c.series.map(s => `<th scope="col">${esc(s.name)}</th>`).join('')}</tr>`;
   const rows = c.x.map((x, i) =>
-    `<tr><th scope="row">${esc(x)}</th>${c.series.map(s => `<td>${esc(fmt(s.values[i], c.unit))}</td>`).join('')}</tr>`
+    `<tr><th scope="row">${esc(x)}</th>${c.series.map(s => `<td>${esc(fmt(s.values[i], c.unit, c.dp))}</td>`).join('')}</tr>`
   ).join('');
   return `<details class="sig-chart-data"><summary>Table of values</summary><table><caption>${esc(c.title)}</caption><thead>${head}</thead><tbody>${rows}</tbody></table></details>`;
 };
@@ -324,13 +325,13 @@ function chartSvg(c, id) {
       const w = Math.max(0, (s.values[0] / total) * innerW - (i < c.series.length - 1 ? gap : 0));
       const fill = i === 0 ? INK.lead : i === 1 ? INK.context : INK.faint;
       const pct = Math.round((s.values[0] / total) * 100);
-      segs += `<rect x="${x.toFixed(1)}" y="${y}" width="${w.toFixed(1)}" height="${bh}" rx="2" fill="${fill}" tabindex="0" role="img" aria-label="${esc(s.name)}, ${esc(fmt(s.values[0], c.unit))}, ${pct} percent" data-l="${esc(s.name)}" data-v="${esc(fmt(s.values[0], c.unit))} · ${pct}%"><title>${esc(s.name)}: ${esc(fmt(s.values[0], c.unit))}</title></rect>`;
+      segs += `<rect x="${x.toFixed(1)}" y="${y}" width="${w.toFixed(1)}" height="${bh}" rx="2" fill="${fill}" tabindex="0" role="img" aria-label="${esc(s.name)}, ${esc(fmt(s.values[0], c.unit, c.dp))}, ${pct} percent" data-l="${esc(s.name)}" data-v="${esc(fmt(s.values[0], c.unit, c.dp))} · ${pct}%"><title>${esc(s.name)}: ${esc(fmt(s.values[0], c.unit, c.dp))}</title></rect>`;
       // Only label inside the segment when the text comfortably fits.
       if (w > 64) labels += `<text x="${(x + 8).toFixed(1)}" y="${y + bh / 2 + 4}" class="sig-chart-inlabel" fill="${i === 0 ? 'var(--black)' : 'var(--black)'}">${pct}%</text>`;
       x += w + gap;
     });
     const key = c.series.map((s, i) =>
-      `<span class="sig-chart-key"><i style="background:${i === 0 ? INK.lead : i === 1 ? INK.context : INK.faint}"></i>${esc(s.name)} ${esc(fmt(s.values[0], c.unit))}</span>`).join('');
+      `<span class="sig-chart-key"><i style="background:${i === 0 ? INK.lead : i === 1 ? INK.context : INK.faint}"></i>${esc(s.name)} ${esc(fmt(s.values[0], c.unit, c.dp))}</span>`).join('');
     return { svg: `<svg viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="${id}-t" preserveAspectRatio="xMidYMid meet"><title id="${id}-t">${esc(c.title)}</title>${segs}${labels}</svg>`, key };
   }
 
@@ -343,7 +344,7 @@ function chartSvg(c, id) {
 
   const grid = ticks.map(t =>
     `<line x1="${PAD.l}" x2="${W - PAD.r}" y1="${py(t).toFixed(1)}" y2="${py(t).toFixed(1)}" class="sig-chart-grid" />` +
-    `<text x="${PAD.l - 10}" y="${(py(t) + 4).toFixed(1)}" class="sig-chart-tick" text-anchor="end">${esc(fmt(t, c.unit))}</text>`).join('');
+    `<text x="${PAD.l - 10}" y="${(py(t) + 4).toFixed(1)}" class="sig-chart-tick" text-anchor="end">${esc(fmt(t, c.unit, c.dp))}</text>`).join('');
 
   const bandW = (W - PAD.l - PAD.r) / c.x.length;
   const labelX = i => c.form === 'bar' ? PAD.l + bandW * i + bandW / 2 : px(i);
@@ -360,8 +361,8 @@ function chartSvg(c, id) {
         const groupW = c.series.length * thick + (c.series.length - 1) * 2;
         const x0 = PAD.l + band * i + (band - groupW) / 2 + si * (thick + 2);
         const y0 = py(v), h = py(yMin) - y0;
-        marks += `<path d="${barPath(x0, y0, thick, h, 4)}" fill="${fill}" tabindex="0" role="img" aria-label="${esc(c.x[i])}, ${esc(s.name)}, ${esc(fmt(v, c.unit))}" data-l="${esc(c.x[i])} · ${esc(s.name)}" data-v="${esc(fmt(v, c.unit))}"><title>${esc(c.x[i])} ${esc(s.name)}: ${esc(fmt(v, c.unit))}</title></path>`;
-        if (si === 0) marks += `<text x="${(x0 + thick / 2).toFixed(1)}" y="${(y0 - 7).toFixed(1)}" class="sig-chart-val" text-anchor="middle">${esc(fmt(v, c.unit))}</text>`;
+        marks += `<path d="${barPath(x0, y0, thick, h, 4)}" fill="${fill}" tabindex="0" role="img" aria-label="${esc(c.x[i])}, ${esc(s.name)}, ${esc(fmt(v, c.unit, c.dp))}" data-l="${esc(c.x[i])} · ${esc(s.name)}" data-v="${esc(fmt(v, c.unit, c.dp))}"><title>${esc(c.x[i])} ${esc(s.name)}: ${esc(fmt(v, c.unit, c.dp))}</title></path>`;
+        if (si === 0) marks += `<text x="${(x0 + thick / 2).toFixed(1)}" y="${(y0 - 7).toFixed(1)}" class="sig-chart-val" text-anchor="middle">${esc(fmt(v, c.unit, c.dp))}</text>`;
       });
     });
   } else {
@@ -370,17 +371,20 @@ function chartSvg(c, id) {
       const d = s.values.map((v, i) => `${i ? 'L' : 'M'}${px(i).toFixed(1)} ${py(v).toFixed(1)}`).join(' ');
       marks += `<path d="${d}" fill="none" stroke="${stroke}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />`;
       const li = s.values.length - 1;
-      // Selective labels only: the endpoint, and the extreme when it is not the endpoint.
-      const exi = s.values.indexOf(Math.max(...s.values));
-      [li, ...(exi !== li && si === 0 ? [exi] : [])].forEach(i => {
+      // Selective labels only: the endpoint, plus each extreme that is not the endpoint.
+      // A monotonic series has its other extreme at the start, which is the number the move is measured from.
+      const hi = s.values.indexOf(Math.max(...s.values));
+      const lo = s.values.indexOf(Math.min(...s.values));
+      const extra = si === 0 ? [hi, lo].filter((i, n, a) => i !== li && a.indexOf(i) === n) : [];
+      [li, ...extra].forEach(i => {
         marks += `<circle cx="${px(i).toFixed(1)}" cy="${py(s.values[i]).toFixed(1)}" r="4" fill="${stroke}" stroke="var(--black)" stroke-width="2" />`;
-        marks += `<text x="${px(i).toFixed(1)}" y="${(py(s.values[i]) - 12).toFixed(1)}" class="sig-chart-val" text-anchor="${i === li ? 'end' : 'middle'}">${esc(fmt(s.values[i], c.unit))}</text>`;
+        marks += `<text x="${px(i).toFixed(1)}" y="${(py(s.values[i]) - 12).toFixed(1)}" class="sig-chart-val" text-anchor="${i === li ? 'end' : i === 0 ? 'start' : 'middle'}">${esc(fmt(s.values[i], c.unit, c.dp))}</text>`;
       });
     });
     // Crosshair hit bands: the reader aims at an x position, never at a 2px line.
     const band = (W - PAD.l - PAD.r) / Math.max(1, c.x.length - 1);
     hits = c.x.map((x, i) => {
-      const rows = c.series.map(s => `${s.name} ${fmt(s.values[i], c.unit)}`).join(' · ');
+      const rows = c.series.map(s => `${s.name} ${fmt(s.values[i], c.unit, c.dp)}`).join(' · ');
       return `<rect x="${(px(i) - band / 2).toFixed(1)}" y="${PAD.t}" width="${Math.max(24, band).toFixed(1)}" height="${H - PAD.t - PAD.b}" fill="transparent" tabindex="0" role="img" aria-label="${esc(x)}, ${esc(rows)}" data-l="${esc(x)}" data-v="${esc(rows)}" data-x="${px(i).toFixed(1)}" />`;
     }).join('');
   }
@@ -460,12 +464,12 @@ const feedTable = (c) => {
   if (c.form === 'split') {
     const total = c.series.reduce((a, x) => a + x.values[0], 0);
     const rows = c.series.map(x =>
-      `<tr><th>${esc(x.name)}</th><td>${esc(fmt(x.values[0], c.unit))}</td><td>${Math.round((x.values[0] / total) * 100)}%</td></tr>`).join('');
+      `<tr><th>${esc(x.name)}</th><td>${esc(fmt(x.values[0], c.unit, c.dp))}</td><td>${Math.round((x.values[0] / total) * 100)}%</td></tr>`).join('');
     return `<figure><table><caption>${esc(c.title)}${c.note ? '. ' + esc(c.note) : ''}</caption><thead><tr><th>${esc(c.xLabel || '')}</th><th>Amount</th><th>Share</th></tr></thead><tbody>${rows}</tbody></table></figure>`;
   }
   const head = `<tr><th>${esc(c.xLabel || '')}</th>${c.series.map(x => `<th>${esc(x.name)}</th>`).join('')}</tr>`;
   const rows = c.x.map((x, i) =>
-    `<tr><th>${esc(x)}</th>${c.series.map(sr => `<td>${esc(fmt(sr.values[i], c.unit))}</td>`).join('')}</tr>`).join('');
+    `<tr><th>${esc(x)}</th>${c.series.map(sr => `<td>${esc(fmt(sr.values[i], c.unit, c.dp))}</td>`).join('')}</tr>`).join('');
   return `<figure><table><caption>${esc(c.title)}${c.note ? '. ' + esc(c.note) : ''}</caption><thead>${head}</thead><tbody>${rows}</tbody></table></figure>`;
 };
 
