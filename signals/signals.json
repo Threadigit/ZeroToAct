@@ -32,6 +32,177 @@
   "signals": [
     {
       "number": null,
+      "slug": "what-the-price-stopped-measuring",
+      "title": "What the Price Stopped Measuring",
+      "seoTitle": "What the Price Stopped Measuring",
+      "seoDesc": "America lost jobs and the odds of a rate rise went up. Nigerian inflation fell for a fifth month and borrowing got dearer. Four markets, four prices coming apart.",
+      "keywords": [
+        "US November payrolls 2026",
+        "jobless claims 1969 low",
+        "OpenAI revenue stall",
+        "Nvidia Senate testimony",
+        "CBN non-bank FX dealer framework",
+        "Dangote Refinery listing",
+        "Kenya inflation November 2026",
+        "Nigeria Treasury bill 16.99%"
+      ],
+      "date": "2026-12-05",
+      "theme": "Macro",
+      "headlineClaim": "The American economy lost jobs in November and the probability of a rate rise on Wednesday went up. Nigerian inflation has now fallen for five consecutive months and the government paid 110 basis points more to borrow for a year than it did a fortnight ago. Kenyan inflation broke through its ceiling and the argument in Nairobi is about whether to cut. After all of that, the S&P 500 finished the week 0.42 points from where it started.",
+      "status": "published",
+      "lastTime": {
+        "of": "the-market-repriced-a-person",
+        "said": "That the market had repriced the resolution of a political problem rather than anything about the business, and that the reinstatement was relief rather than information. Five falsifiers were named: a Fed hold on 9 December, Nvidia holding above $165.05 through December, Nigeria's next auction clearing below the 71 basis point move, the internal investigation committee going quiet without published findings, and Dangote trading below its ₦525 offer in its first fortnight.",
+        "verdict": "Half right",
+        "landed": "The central call holds. Nvidia closed Friday at $138.81, about sixteen percent below Monday's $165.05 peak, so the reinstatement was relief and not information. Dangote touched ₦525.70 but closed the week at ₦601, above the offer, so the subscription was not pure allocation scarcity. The Nigeria test went the other way, and we should say so plainly: the auction cleared higher, at 16.99 percent, not lower. That is the branch we ourselves described as a different regime from the one we have been running since September, so the September framing is now out of date rather than confirmed. Two tests are unresolved. The Fed decides on Wednesday. And the governance test was about Nvidia's own investigation committee publishing findings, which has not happened; Huang testifying for three and a half hours before the Senate Banking Committee is a different body and does not settle it."
+      },
+      "written": [
+        "In four markets this week, a price and the thing it is supposed to measure came apart. That is not coincidence. It is what happens when committees stop taking instructions from their own domestic data, and it changes how to read every number between now and February.",
+        {
+          "h": "Washington: the number that did not matter"
+        },
+        "The Bureau of Labor Statistics reported on Friday that non-farm payrolls fell by 6,000 in November. Consensus was somewhere between 80,000 and 90,000 added. The release calls employment essentially unchanged, which is the formal way of saying the number was negative and small.",
+        "The revisions did more damage than the headline. September was revised down by 57,000, from 60,000 added to 3,000. October was revised down by 21,000, from 165,000 to 144,000. Together the two months are 78,000 lower than previously reported. The strong autumn labour market everybody read about in October did not happen.",
+        "Unemployment came in at 4.0 percent, down from 4.1. That looks like strength and is not: the labour force shrank by 178,000 and participation is 61.8 percent. Average hourly earnings rose 3.0 percent on the year, the slowest pace since the pandemic and below October's 3.8 percent headline inflation. And the average duration of unemployment rose to 27.4 weeks, the longest since December 2021.",
+        "Now the part that matters. Before Friday's release, futures put the probability of a quarter-point rise on 9 December at 92.5 percent. After it, 94.6. A report showing the economy shed jobs made a rate increase marginally more likely.",
+        "There is one honest reason for that, and it arrived the day before. Weekly jobless claims fell to 181,000, the lowest since May 1969. Fifty-seven years. Treat that print with some care, because it covers the week ending 28 November and the Thanksgiving holiday can distort a single week. But the direction is not in doubt: claims have not exceeded 230,000 at any point this year.",
+        "So the labour market is not deteriorating in the way a negative payroll print usually signals. Almost nobody is being let go. Almost nobody is being hired either, and the people already out are staying out for twenty-seven weeks.",
+        "That combination has a name if you have ever been in one: a frozen market. Companies are not firing, because losing a trained person into a tight market is expensive. They are not hiring, because money costs more and the demand case is unproven. Core inflation is 3.3 percent and the committee has two dissenters who already voted for increases in October.",
+        "So the Fed is going to raise rates into an economy that is not creating jobs, and it will be able to point at 181,000 claims while it does so.",
+        "Where you read this from changes what it means. In the United States, a hiring freeze with no firing wave is the most awkward labour market to be young in. In Britain, the same split is further along. In Nigeria, a higher-for-longer dollar means the carry that supports the naira stays expensive to defend. In Kenya, it means the external debt bill keeps rising while the domestic argument is about cheaper money.",
+        {
+          "h": "The AI question changed from who lends to who pays"
+        },
+        "Two weeks ago the Federal Reserve said the weak joint in the artificial intelligence build-out was its financing. Last week the Bank of England put the number at just over four trillion dollars of potential exposure. Both were questions about debt.",
+        "On Friday the Wall Street Journal reported that OpenAI's annualised revenue had reached about fifty billion dollars by the end of November and was largely unchanged from two months earlier, roughly twenty percent below the company's own internal outlook. OpenAI released new versions of its flagship models on 17 November and the launch did not move the line.",
+        "The company disputes the framing. It says its third-quarter annualised run rate grew more than seventy percent and its enterprise run rate doubled, and its chief financial officer pointed to a three billion dollar advertising run rate while cautioning that the figure was extrapolated from a single day's takings on Cyber Monday. Both things can be true: a business can be growing fast year on year and flat for two months.",
+        "The market took the second reading. Nvidia fell 7.81 percent on Friday, closing at $138.81. Read that again. The largest company in the index fell almost eight percent on a report about a private company's revenue, not about its own. Its quarter three weeks ago was the strongest in its history. Microsoft fell too, shedding a reported two to four percent and some $320 billion of market value. Al Jazeera reports Nvidia has now lost more than a trillion dollars from its peak this year.",
+        "This is the part of the week that will matter in a year. A lending problem can be refinanced. A demand problem cannot.",
+        "And the political overhang grew. Huang spent Thursday before the Senate Banking Committee, at a hearing titled Protecting America's AI Advantage: Oversight of U.S. Export Controls, for nearly three and a half hours. He said, on the record, “Regretfully, I do believe that computers are being smuggled with our chips in it.” It was the first time he had acknowledged it.",
+        "On Megaspeed, the Singapore company under United States investigation, the timeline did him no favours. Commerce had been investigating it since 2024 and asked Nvidia for its sales records in May 2025. Nvidia placed Megaspeed on its own no-sell list in June 2025. Huang said Nvidia's investigations found no evidence that Megaspeed diverted chips to China, denied giving confidential information to a Megaspeed executive and denied that the relationship influenced Nvidia's dealings with the company. United States intelligence agencies have not determined whether she passed information to Beijing. Commerce Secretary Howard Lutnick has confirmed he will testify publicly before the same committee. Democrats take control of both chambers in January.",
+        {
+          "h": "London: the same split, further along"
+        },
+        "Britain produced the clearest version of this week's pattern.",
+        "The final S&P Global services purchasing managers index, published Thursday, came in at 53.3, up from 52.8 in October and the highest since February. The flash estimate had been 52.0, so activity was stronger than first measured. The composite index was 53.4, also the highest since February. Manufacturing came in at 53.0 on Tuesday.",
+        "And services firms cut staff again, with new orders rising. Some attributed it to automation, others to payroll costs, thin margins and spare capacity. The Office for National Statistics reported in November that payrolled employment fell and vacancies kept declining.",
+        "So output is accelerating and employment is falling, in the same survey, from the same firms. Input cost inflation in services eased to a three-month low and the prices those firms charge rose at the slowest pace since July, which is the disinflation the Bank of England has been waiting for.",
+        "The Bank raised Bank Rate to 4.00 percent in November on an eight to one vote, with the dissent arguing for more. It meets again on 17 December. A country whose firms are growing output while shedding workers is not obviously one that needs tighter money. It is getting it anyway.",
+        {
+          "h": "Abuja and Lagos: two prices in one week"
+        },
+        "Nigeria produced two large events, pointing in opposite directions.",
+        "The cost of government money went up again. Wednesday's Treasury bill auction cleared at 16.29 percent on the 91-day, up 29 basis points, 16.35 on the 182-day, up 21, and 16.99 on the 364-day, up 39. Against an ₦850 billion offer, subscriptions reached ₦1.559 trillion and allotments ₦1.39 trillion, of which ₦1.321 trillion went to the one-year. That is 95 percent of everything allotted, and 85 percent of everything bid.",
+        {
+          "chart": {
+            "form": "line",
+            "title": "What Nigeria pays to borrow for a year",
+            "note": "Three auctions, 110 basis points. Over the same period headline inflation fell for a fifth straight month and the policy rate did not move.",
+            "xLabel": "Auction",
+            "unit": "%",
+            "x": [
+              "11 Nov",
+              "25 Nov",
+              "2 Dec"
+            ],
+            "series": [
+              {
+                "name": "364-day stop rate",
+                "values": [
+                  15.89,
+                  16.6,
+                  16.99
+                ]
+              }
+            ],
+            "source": "DMO Treasury bill auction results of 11 and 25 November and 2 December 2026, as reported.",
+            "dp": 2
+          }
+        },
+        "Two things sit underneath it. System liquidity was ₦4.72 trillion on 1 December after the central bank repaid ₦1.63 trillion of maturing open market operation bills, so a great deal of cash was looking for a home. And external reserves fell by $1.18 billion between 2 and 26 November. Demand was abundant and the government still paid more, which tells you investors are pricing currency risk and the February meeting rather than the inflation print.",
+        "Because that is the other half of it. The Monetary Policy Committee does not meet again until 22 and 23 February. Nobody buys a one-year bill cheaply on the hope of a cut that cannot arrive for eleven weeks.",
+        "And the rules for moving money changed. A circular from the central bank's Trade and Exchange Department, effective 2 December, replaced the existing arrangement for non-bank participation in the foreign exchange market with three categories. Category one is authorised dealer banks, whose capital follows their banking licence and who keep unrestricted access. Category two is non-bank and requires ₦20 billion of share capital. Category three is non-bank, requires ₦10 billion, and permits retail transactions under the Foreign Exchange Manual.",
+        "Then the two sentences that decide who survives. Existing approvals for non-bank participants to conduct cross-border foreign exchange transactions become invalid on 28 February 2027. And a payment services licence on its own confers no foreign exchange or outbound cross-border authority.",
+        "The operating conditions are as consequential as the capital. Neither non-bank category may hold an overnight foreign exchange position. All naira receipts and payments arising from foreign exchange transactions must route through designated settlement accounts. Every authorised dealer must report transactions in real time through the FX Blotter platform, with client transactions integrated into the Trade Monitoring System. Reporting also describes monthly inward remittance tests, of $500 million for category two and $250 million for category three on a rolling three-month basis. Those are not thresholds a small operator reaches by trying harder.",
+        "Lagos listed Africa's most valuable company and broke its own index doing it. Dangote Petroleum Refinery was admitted to the Nigerian Exchange on Tuesday 1 December at a reference price of ₦525, after an offer that raised about ₦2.798 trillion, roughly $2.05 billion, following a 30 percent overallotment. The exchange had scrapped its first-day price limit for new listings.",
+        "It rose as much as 30 percent on debut and closed at ₦629, up 19.81 percent, on 18,474 transactions. On Wednesday it fell 10 percent to ₦566.10. On Thursday it touched ₦525.70, within a naira of its offer price, and closed at ₦564.80. On Friday it rose 6.41 percent to ₦601, taking its market capitalisation to about ₦75.4 trillion.",
+        "The exchange's total market capitalisation went from ₦159.04 trillion to a record ₦229.7 trillion in one session, a rise of 44.44 percent. One company accounts for roughly 30 percent of that. Its free float is about four percent of admitted shares, with Aliko Dangote holding about 83.5 percent and the national oil company about 6.5. On Thursday it accounted for 60.63 percent of all the money traded on the exchange, with ₦26.25 billion of turnover.",
+        "An index where one name is thirty percent of the weight and four percent of the float has stopped describing the market it is named after. The All Share Index closed Thursday at 236,413.96, up 51.92 percent for the year, and Ghana's composite index has overtaken Nigeria as Africa's best performer this year in local currency terms at about 55 percent. That year-to-date number is now an average of several hundred companies and one order book, and the order book is winning.",
+        {
+          "h": "Nairobi: the ceiling broke and the argument is about cutting"
+        },
+        "Kenya's National Bureau of Statistics reported November inflation at 7.6 percent, up from 7.3 in October. That is the fifth consecutive monthly increase, the highest since June 2023, and above the 7.5 percent upper bound of the central bank's target.",
+        "The composition is harsher than the headline. Transport costs rose 16.9 percent year on year. Food and non-alcoholic beverages rose 10.8 percent. Housing, water, electricity and gas rose 4 percent.",
+        "The Monetary Policy Committee makes its final decision of the year on 9 December, the same day as the Fed. The Central Bank Rate has been 8.75 percent since before October, which puts the real rate near one percent. On Friday the Kenya Bankers Association published a note urging the committee to hold, arguing a cut would risk the recovery in private sector credit, that growth is uneven with agriculture moderating, and that a widening current account deficit threatens the shilling.",
+        "Read that carefully. Inflation has broken the ceiling for the first time in nearly four years and the domestic banking industry is lobbying against a cut rather than against a rise. That is a market where nobody expects the inflation number to drive the decision.",
+        "One mechanical point connects Nairobi to the rest of this edition. Brent closed Friday at $91.63, down about five percent on the week and roughly twenty percent across November, its first losing month since June, after reaching $117 at the end of October. Kenyan transport inflation at 16.9 percent is measuring the oil price of two and three months ago. The relief is already in the tanker and not yet in the index, which is exactly the lag that makes a December decision hard.",
+        "Meanwhile OPEC and its partners met by video on 29 November, endorsed a review of each member's maximum production capacity as the basis for 2027 baselines, set no new output levels, and deferred the production decision to a ministerial meeting on 6 June 2027 or earlier. Iraq challenged the review's findings. A cartel that cannot agree on how much each member can produce is not in a position to defend a price."
+      ],
+      "method": "Written on 5 December 2026, covering 29 November to 5 December. Background outside that window is dated where it appears.\n\nThe claims print of 181,000 covers the week ending 28 November; Thanksgiving can distort a single week, and the unadjusted figure was 182,427. The effective yield of about 20.5 per cent and the real return of roughly six points are arithmetic on the published rate, not published figures. The ₦1.321 trillion taken by the one-year is 95 per cent of what was allotted and 85 per cent of what was bid; the two are often conflated.\n\nThe Dangote offer is ₦2.798 trillion after a 30 per cent overallotment, against ₦2.73 trillion at 26.7 per cent reported a fortnight ago; the sources are not reconciled. The $500 million and $250 million remittance tests come from reporting rather than the circular itself.\n\nThe OpenAI revenue figure is the Wall Street Journal’s, relayed by others; the original was not read. The Megaspeed dates come from hearing coverage rather than a transcript, and nothing here concludes on the allegations. Index levels, the 7.81 per cent fall and the Dangote daily closes come from market reporting rather than exchange data; rate probabilities are CME FedWatch as cited there.",
+      "disclosure": [
+        "Tolu Adetuyi is also co-founder of Nestpay, a cross-border payments business operating under a Nigerian international money transfer operator licence. This edition reports on a new central bank framework that directly governs non-bank cross-border foreign exchange participants, including money transfer operators, and sets capital and volume thresholds that will determine which of them continue operating after 28 February 2027. That is his commercial interest as well as his subject, and the Nigerian sections should be weighed accordingly.",
+        "Anthropic builds the model used in preparing this brief and competes with OpenAI, which this edition reports on."
+      ],
+      "sources": [
+        {
+          "label": "Bureau of Labor Statistics, The Employment Situation, November 2026",
+          "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+        },
+        {
+          "label": "Reuters via Yahoo Finance, US initial jobless claims fall to 181,000",
+          "url": "https://finance.yahoo.com/economy/policy/articles/us-initial-jobless-claims-fall-142115359.html"
+        },
+        {
+          "label": "Tech Policy Press, transcript of Jensen Huang's testimony before the Senate Banking Committee",
+          "url": "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/"
+        },
+        {
+          "label": "NPR, four takeaways from Nvidia CEO Jensen Huang's Senate testimony",
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
+        },
+        {
+          "label": "PYMNTS, OpenAI annualized revenue stalls at $50 billion",
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-annualized-revenue-stalls-50-billion-dollars-before-potential-ipo/"
+        },
+        {
+          "label": "Premium Times, CBN introduces three-tier FX dealer framework, sets N20 billion capital for non-banks",
+          "url": "https://www.premiumtimesng.com/business/business-news/929857-cbn-introduces-three-tier-fx-dealer-framework-sets-n20-billion-capital-for-non-banks.html"
+        },
+        {
+          "label": "BusinessDay, CBN sets N20bn capital threshold for non-bank FX dealers",
+          "url": "https://businessday.ng/news/article/cbn-sets-n20bn-capital-threshold-for-non-bank-fx-dealers/"
+        },
+        {
+          "label": "Nairametrics, investors commit N1.48 trillion to 364-day NTBs as CBN allots N1.39 trillion",
+          "url": "https://nairametrics.com/"
+        },
+        {
+          "label": "ThisDay, Dangote Refinery shares slide as Ghana emerges best-performing stock market",
+          "url": "https://www.thisdaylive.com/"
+        },
+        {
+          "label": "Kenya National Bureau of Statistics, consumer price index, November 2026",
+          "url": "https://www.knbs.or.ke/"
+        }
+      ],
+      "proveWrong": "The Fed, Wednesday. We read the expected increase as driven by inflation and asset prices rather than employment. If the committee holds, or raises and points at the labour market as the reason, the reading here is wrong. The revisions. We read a negative print plus 78,000 of downward revisions as a hiring stop rather than the start of a downturn. If December payrolls, due 8 January, come in above 100,000 with upward revisions attached, November was noise and we treated it as structure. Kenya, Wednesday. We read 7.6 percent against a 7.5 percent ceiling as a genuine constraint. If the committee cuts anyway, the ceiling is softer than it looks. Nigeria's curve. Two consecutive auctions have cleared higher. If the next clears lower, this was a liquidity event around ₦1.63 trillion of repaid central bank bills rather than a repricing of currency and duration risk. Dangote's float. We read the index concentration as structural. If the free float rises materially inside two quarters through a follow-on or a lock-up expiry, the problem corrects itself. OpenAI. We read a flat run rate as a question about demand. If the next disclosure shows the two-month stall was a measurement or billing artefact rather than slowing usage, we gave it too much weight.",
+      "nextMove": [
+        {
+          "who": "Career",
+          "do": "The risk you are carrying changed shape this week, and it is not the one in the headlines. Jobless claims at 181,000 are the lowest since 1969, so the chance of being let go is about as low as it has been in your working life. Payrolls fell and September was revised from 60,000 down to 3,000, so the chance of being hired is also low, and the average spell of unemployment is now 27.4 weeks. The danger is not losing your job. It is being unable to move. If you were planning to change employer in the first quarter, the competing offer you were counting on as leverage is less likely to materialise than October's data suggested, so open the internal conversation now rather than in March. There is one unusually specific opening. Nigeria's new foreign exchange framework invalidates every existing non-bank cross-border approval on 28 February 2027. That is about twelve weeks. Anyone who can take a money transfer operator or payments firm through a category application, a capital raise and a volume test in that window is doing work that cannot be deferred and cannot be done by a generalist."
+        },
+        {
+          "who": "Business owners and operators",
+          "do": "You were handed a hurdle rate on Wednesday. Nigeria's one-year Treasury bill cleared at 16.99 percent, and because it is a discount instrument the effective yield is about 20.5 percent. Against October inflation of 14.06 percent that is roughly six points of real return, for a year, from the federal government. Any naira project that does not clear twenty percent is worth less than doing nothing with the same money. Put that number at the top of the 2027 plan and make every line below it argue with it. If you hold a non-bank foreign exchange or money transfer licence, the arithmetic is more urgent: category two is ₦20 billion of share capital, category three ₦10 billion, neither may hold an overnight position, and your current approval stops working on 28 February. Work out this month which category you can actually reach, because the honest answer determines whether you are raising capital, finding a merger or exiting the cross-border business, and all three take longer than twelve weeks. In the United States and Britain, one line from the labour data is worth acting on: nobody is quitting. That makes retention cheaper than you assumed and hiring slower than you planned."
+        },
+        {
+          "who": "Investors",
+          "do": "Your Nigerian benchmark changed on 1 December and almost nobody has told you. Dangote Refinery is now roughly thirty percent of the Nigerian Exchange by market value on a free float of about four percent of its shares, and on Thursday it was 60.63 percent of everything traded. An index with that concentration and that little float is no longer measuring Nigerian corporate performance. If you hold a Nigerian index fund or a benchmarked mandate, find out this week what proportion of it is now one refinery. Second, Nigerian one-year paper at an effective 20.5 percent against 14.06 percent inflation is the clearest real return in any market in this edition, and it has improved for two consecutive auctions. That is the opposite of what we told you in September; we were wrong then and the arithmetic is better now. Third, on the artificial intelligence trade: Nvidia fell 7.81 percent on Friday because of a report about OpenAI's revenue, and Microsoft shed a reported $320 billion the same day. If you own one of these companies you hold exposure to the balance sheets and the customers of the others, whether you chose that or not. The question has moved from who is lending to who is paying, and the second has no refinancing option."
+        }
+      ]
+    },
+    {
+      "number": null,
       "slug": "the-market-repriced-a-person",
       "title": "The Market Repriced a Person",
       "seoTitle": "The Market Repriced a Person",
@@ -101,7 +272,7 @@
               {
                 "name": "November 2026",
                 "values": [
-                  4.0,
+                  4,
                   1.4,
                   0.7,
                   2.5
@@ -267,10 +438,10 @@
               {
                 "name": "Week to 20 November",
                 "values": [
-                  23.0,
-                  10.0,
+                  23,
+                  10,
                   8.6,
-                  8.0,
+                  8,
                   3.9
                 ]
               }
