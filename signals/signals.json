@@ -32,6 +32,189 @@
   "signals": [
     {
       "number": null,
+      "slug": "three-shifts-one-deadline",
+      "title": "Three Shifts, One Deadline",
+      "seoTitle": "Three Shifts, One Deadline",
+      "seoDesc": "The cheapest money on earth got dearer and the yen said nothing. Nigeria rewrote its borrowing calendar mid-quarter. And the rules on who may rent computing power collapsed in the House, three weeks before a new Congress arrives.",
+      "keywords": [
+        "Bank of Japan 1.5 percent",
+        "yen carry trade",
+        "ECB December 2026",
+        "Bank of England 5-4 hold",
+        "Nigeria Treasury bill 17.85",
+        "Nigeria inflation November 2026",
+        "NDAA chip export controls",
+        "AI Overwatch Act"
+      ],
+      "videoId": "HyhaVrnMPEY",
+      "date": "2026-12-20",
+      "theme": "Macro",
+      "headlineClaim": "Three things changed last week that alter what you earn, what your business pays and what your savings are worth, and all three now run on a clock that stops in January. The cheapest funding on earth got dearer and the currency that normally warns you stayed still. Nigeria rewrote its own borrowing calendar mid-quarter. And the rules governing who may buy or rent advanced computing power collapsed on the floor of the House of Representatives.",
+      "status": "published",
+      "lastTime": {
+        "of": "priced-for-a-peace",
+        "said": "That this week’s oil price did not contain the Houthi claim on the East-West pipeline, and that Nigeria’s yield rise was a repricing rather than a liquidity event. Five falsifiers were named, of which two have resolved. We also wrote, in the body but not as a named test, that Britain was about to tighten into weakness, putting market pricing near 90 per cent for a December rise.",
+        "verdict": "Half right",
+        "landed": "Nigeria held and it is the clean win. We said that if the next auction cleared lower, the rise was a liquidity event. On 16 December it cleared higher a fifth time, at 17.85 per cent, on ₦3.68 trillion of bids the day after ₦2.33 trillion of maturities. Abundant liquidity and a higher rate is a repricing. Monday’s open went against us on the terms we set ourselves: we said that if Brent opened within about one per cent of $84.77 and stayed there, our warning was noise. It settled at $84.78. One cent. The warning was noise. Britain is the one that should sting, because we were not even wrong about the number. We printed market pricing near 90 per cent and treated it as settled, and the Bank held five to four. We should say plainly that we printed that figure without attributing it and without the economist split beside it: a Reuters poll before we published had 30 of 56 economists expecting a hold. The disagreement was where the answer sat, and we reported the market instead of the disagreement. A five to four vote is exactly the ten per cent we waved away."
+      },
+      "written": [
+        "Three things changed last week that can alter what you earn, what your business pays and what your savings are worth. All three now run on a clock that stops in January.",
+        "The world’s cheapest money got more expensive, and the currency that normally warns you stayed still. Nigeria rewrote its own borrowing calendar in the middle of a quarter. And the rules governing who may buy or rent advanced computing power collapsed on the floor of the United States House of Representatives, three weeks before a new Congress arrives and a trade truce expires.",
+        "Most of what happened last week was noise. Oil went down seven per cent and then up six. Two central banks disagreed in public. An index fell into a correction on Tuesday and finished the week up. None of that changes your conditions. These three do.",
+        {
+          "h": "Money: the cheapest funding on earth got dearer, and the yen said nothing"
+        },
+        "The Bank of Japan raised its policy rate by a quarter point to 1.50 per cent on Friday, seven votes to two, Toichiro Asada and Ayano Sato preferring to hold and examine the lagged effects of earlier increases. Both had dissented in September too. The guideline for the uncollateralised overnight call rate moves from around 1.25 per cent to around 1.50, effective 21 December, with the complementary deposit facility at 1.50 and the basic loan rate at 1.75 on the same day. That is the highest since 1995 and the third increase of 2026. The Bank said it will continue to raise the policy interest rate.",
+        "One number keeps this in proportion. Japanese consumer prices rose about 2.5 per cent in November and core is running near 2.6. At a 1.50 per cent policy rate, Japan’s real rate is still below zero. Three increases in a year have not made Japanese money expensive. They have made it less free.",
+        "Japan is where the world borrows cheaply. A great deal of global leverage, in equities, in emerging market debt, in property and in crypto, is funded by borrowing yen at Japanese rates and buying something that yields more. That cost has now risen three times in a year.",
+        "Here is the part almost nobody led with. The yen did not move. Dollar-yen held around 161.70, up 0.15 per cent, and the Nikkei rose 1.20 per cent to 60,482. Long-dated Japanese government bond yields fell. A central bank running its fastest tightening cycle in decades produced no currency response at all.",
+        "In August 2024 an unwinding of these positions moved global equities violently, and the warning that time came through the currency. This time the currency is quiet. That is not reassurance. It is the absence of a signal you have been trained to rely on.",
+        "Around it, the rest of the week. The Federal Reserve raised to 4.00 to 4.25 per cent on 9 December and its projections imply two more next year. The European Central Bank raised all three key rates by a quarter point on Thursday, the deposit facility to 2.75 per cent, the main refinancing rate to 2.90 from 2.65 and the marginal lending facility to 3.15, all effective 23 December. It is the third increase of 2026 and takes the cumulative move to 75 basis points.",
+        "Note what moved further than the rate. Staff lifted projected headline inflation to 3.1 per cent in both 2026 and 2027, from 2.5 per cent in September, with 2.3 in 2028 and the two per cent target reached only in 2029. Core, excluding energy and food, is now put at 2.8 per cent for 2027. The revision is attributed to the energy shock that began in March proving more persistent. A rate that rose 25 basis points against a forecast that rose 60 leaves euro area real rates lower after the increase than before it. The Council is not pre-committing to a rate path. It next meets on 4 February, which is Christine Lagarde’s last meeting: she announced on 29 October that she steps down on 7 February, nine months before her term ends.",
+        "The Bank of England held at 4.00 per cent by a majority of five to four. Four members, Megan Greene, Clare Lombardelli, Catherine Mann and Huw Pill, wanted 4.25. The Committee judged that the evidence since November does not justify a back-to-back increase, and said a further rise as soon as February is possible.",
+        "Three of the four tightened inside ten days. The fourth has four of nine members already voting to.",
+        {
+          "h": "Government: Nigeria rewrote its own borrowing calendar"
+        },
+        "A government that changes its published borrowing schedule mid-quarter is telling you something it has not said out loud.",
+        "On Wednesday the Central Bank of Nigeria held a Treasury bill auction that was not in the original fourth-quarter calendar. The calendar was revised to insert it. One trillion naira was offered. Bids came to ₦3.68 trillion and the bank allotted ₦2.09 trillion, more than double what it advertised, of which about ₦1.95 trillion went to the one-year. That paper cleared at 17.85 per cent, up ten basis points, the fifth consecutive increase and the highest since 7 January. Bids ranged from 16.64 to 19.30 per cent. The 91-day cleared at 16.49 and the 182-day at 16.66.",
+        "A further one trillion naira auction has been scheduled for 23 December, settling on the twenty-fourth. Roughly ₦7.01 trillion of open market operation bills mature across the rest of December, ₦2.33 trillion of it on 15 December, the day before the unscheduled auction. The finance minister said on 2 December that Nigeria could approach the international debt market in December or January.",
+        "Put the sequence together. Enormous maturities land. An auction appears that was not on the calendar. It is heavily oversubscribed and the government takes double what it asked for, at a higher rate than the week before. Another is scheduled inside seven days. A foreign bond issue is floated. That is not a country fine-tuning its curve. That is a treasury raising cash on a deadline.",
+        "And it is doing so into falling inflation, which is the part that should stop you. Headline inflation fell to 13.92 per cent in November from 14.06 in October, a sixth consecutive annual decline. Food inflation fell to 17.94 per cent from 19.13. On the conventional reading, borrowing costs should be falling. They have risen at five auctions in a row.",
+        "There is a second number in that release which explains more than the headline. Month on month, prices rose 1.10 per cent in November against 0.43 per cent in October. They more than doubled. Monthly food inflation went from minus 0.75 per cent to plus 0.12. Core accelerated.",
+        "The annual rate is falling because it is dropping worse months off the back end. The monthly rate is what is happening now, and what is happening now got faster. Investors charging a fifth consecutive increase are pricing the second number, not the first.",
+        {
+          "chart": {
+            "form": "line",
+            "title": "What Nigeria pays to borrow for a year",
+            "note": "Six auctions, 205 basis points, while the annual inflation rate fell for a sixth straight month.",
+            "xLabel": "Auction",
+            "unit": "%",
+            "dp": 2,
+            "x": [
+              "28 Oct",
+              "11 Nov",
+              "25 Nov",
+              "2 Dec",
+              "9 Dec",
+              "16 Dec"
+            ],
+            "series": [
+              {
+                "name": "364-day stop rate",
+                "values": [
+                  15.8,
+                  15.89,
+                  16.6,
+                  16.99,
+                  17.75,
+                  17.85
+                ]
+              }
+            ],
+            "source": "DMO and CBN Treasury bill auction results, 28 October to 16 December 2026, as reported."
+          }
+        },
+        "What this does to everything priced off it. A one-year bill at 17.85 per cent, sold at a discount, returns roughly 21.7 per cent. Every naira loan, overdraft, commercial paper issue and lease in the country prices above that. Nigerian equities have already conceded: the All Share Index closed Friday at 225,814.93, down 0.31 per cent on the week, after the week before removed ₦13.84 trillion of market value.",
+        "Kenya sits on the other side of the same week. Its central bank held at 8.75 per cent on 9 December, with inflation at 7.6 per cent and above its own ceiling, and gave lower global oil prices as a reason to expect a return to target. Brent finished last week near ninety dollars. Kenyan transport inflation was running at 16.9 per cent in the year to November. Neither Abuja nor Nairobi meets again until February.",
+        {
+          "h": "Technology: the rules on compute fell over, with three weeks on the clock"
+        },
+        "This is the shift with the shortest fuse and the least coverage, and it reaches anyone who rents computing power rather than owning it.",
+        "Four bills were attached to the United States defence authorisation for fiscal 2027: the AI Overwatch Act, the Chip Security Act, the MATCH Act and the Remote Access Security Act. Together they would require licences for advanced chip exports to China and other countries of concern, mandate anti-diversion mechanisms in the chips themselves, and require allied governments to match United States controls within about 150 days or face controls on their own chipmaking equipment.",
+        "The House rejected the rule for the bill on 10 December, 197 to 224, lost a second procedural attempt on 15 December, and then voted the bill itself down on 16 December, 205 to 216, with eleven members not voting. It was taken under suspension of the rules, which on 421 votes cast needed 281, and it did not reach even a simple majority. Support was almost entirely Republican and opposition almost entirely Democratic. H.R. 11244, the Michael D. Rogers National Defense Authorization Act, carries about $1.15 trillion, and an equivalent has passed for 65 consecutive years.",
+        "Read the reason carefully, because it changes the risk. The chip provisions did not lose on their merits. Democrats opposed the package over the administration’s military actions in Iran. The tightest consensus in Washington is riding on a bill that is failing for reasons that have nothing to do with it, which is a worse position than open disagreement.",
+        "Two dates follow, and they are the same week.",
+        "3 January. The 119th Congress ends and the bill dies with it. At noon that same day the 120th convenes, with a Democratic House of 260 seats against 175 and a Democratic Senate of 56, both won on 3 November. So the deadline and the handover are one event: either the chip language passes in the next fortnight under the people who wrote it, or it is rewritten by a chamber whose leadership has spent the autumn attacking the administration’s enforcement record.",
+        "10 January. The Bureau of Industry and Security’s suspension of an entity-list rule expires, and the trade truce with China expires the same day. Reviving the rule risks reviving China’s rare earth controls alongside it.",
+        "The week’s hearing sits inside this. The Commerce Secretary testified voluntarily before the Senate Banking Committee on Thursday, at a public session titled \"Oversight of US Export Controls,\" two weeks after Nvidia’s chief executive appeared before the same committee. It ran more than three hours and drew criticism from both parties, including the charge that the department had refused to meet basic legal obligations to keep Congress informed. On 14 December four senators, Democrats Elizabeth Warren and Andy Kim and Republicans Jim Banks and John Kennedy, wrote asking him to \"immediately revoke or suspend all active export licenses\" covering Nvidia chips and servers bound for China or intermediaries in Malaysia, Thailand, Vietnam and Singapore. The letter sets out ten requested actions and notes that bipartisan members made the same request in March and that he \"does not appear to have done so.\"",
+        "In his defence he cited a twenty-fold rise in export-control penalties, from $16 million in 2024 to $324 million in 2025, and argued that chip security ultimately rests on domestic production, with the United States on track to make 40 to 50 per cent of its chips at home. Chipmakers’ representatives say the export control bureau has stopped taking their calls. China’s commerce ministry has warned of countermeasures and named Nvidia and ASML.",
+        "Why this reaches Lagos and Nairobi. One of those bills, the AI Overwatch Act, would treat advanced chip sales more like arms sales and now covers remote access to chips, not only physical export. An industry coalition has warned it would freeze export controls in statute for at least eighteen months.",
+        "If your business trains or runs models on rented capacity, or builds on a United States provider’s interface, you do not own a chip and you have assumed that is the end of the question. Remote access being drawn into a licensing regime is the end of that assumption. Nobody is suggesting Nigeria or Kenya is a target. The risk is not being named. It is being swept into a compliance process designed for somewhere else, administered by a bureau that has stopped answering the phone, under a statute written in three weeks by people who are angry.",
+        {
+          "h": "The one price that moved everything else"
+        },
+        "Oil is the connective tissue and it behaved strangely enough to be worth a short note.",
+        "Brent fell more than seven per cent in the week to 11 December on expectations that the Middle East war was ending, closing at $84.77. On Saturday 12 December the Houthi military spokesperson claimed five operations against Saudi targets including a pumping station on the East-West pipeline, the route built to avoid the Strait of Hormuz. Saudi Arabia offered no comment and nothing was confirmed. On Monday Brent settled at $84.78. One cent.",
+        "On Tuesday it touched $82.61, a four-month low. Then attacks on tankers moved it 4.04 per cent on Thursday and it finished last week near ninety dollars, up 6.19 per cent, a larger move than the Nasdaq managed.",
+        "The useful distinction is small and worth keeping: a claim about fixed infrastructure moved almost nothing, and interference with moving cargo moved everything. A pipeline claim can be denied. A ship that does not arrive is a barrel that does not exist.",
+        "That price now sits under three of the decisions above, and the Bank of England’s minutes show a committee that saw the trap coming. Lower oil, refined product and gas prices had cut its expected peak in consumer price inflation from around five per cent in mid-2027 to around four. In the same minutes the Committee judged it \"premature to assume that the recent falls in energy prices would be sustained\" and said the near-term outlook would remain sensitive to energy markets. Within a day, Brent was six per cent higher.",
+        "So the fair criticism is not that the Bank was naive. It warned about exactly this and still had to publish a lower number, because a forecast has to use a price and the only price available is the one on the screen. And it was not leaning on cheap energy in any case: the same minutes record that household energy costs are still set to rise materially, with Ofgem’s cap for January to March up around 26 per cent to £2,166. British inflation was 3.6 per cent in November and services inflation 3.7. Bank staff put underlying pay growth around three and a half per cent, above the target-consistent estimate, and measures of underlying inflation above target-consistent rates. Four of nine members have seen enough.",
+        "The same price is why Kenya expects to return to target, and why Nigeria’s revenue outlook improved in the week its borrowing cost rose."
+      ],
+      "method": "Written on 20 December 2026, covering 13 to 19 December.\n\nWe read two documents in full rather than coverage of them: the Bank of England’s Monetary Policy Summary and minutes for the meeting ending 16 December, and the Senate Banking Committee letter of 14 December. Every phrase quoted from the Committee or that letter comes from those. The Japanese, euro area and Nigerian figures are from reporting that cites the releases, consistent across several accounts.\n\nOur own arithmetic: the effective yield near 21.7 per cent on a 17.85 per cent discount rate, the 205 basis point move since 28 October, the point that the European Central Bank’s inflation forecast rose by more than its policy rate, and the count of five and a half years of British inflation above target.\n\nThe 205 to 216 House total is well sourced, as is the 197 to 224 rejection of the rule on 10 December, recorded as roll call 351. Published party breakdowns do not reconcile with the total, differing by a vote, so we describe the split rather than print it. Prices and index levels come from market reporting. Sources differ on Brent’s Friday settlement, with $89.35 and about $90.02 in circulation; we use about ninety and the 6.19 per cent weekly change, which reconcile with the $84.77 starting point.\n\nOn the compute warning. No bill has passed, no rule covering remote commercial access exists today, and no African jurisdiction has been named. We assert that four bills with this scope reached a defence package, that it failed on 16 December and faces a 3 January deadline, that one covers remote access, and that two further expiries fall on 10 January. The inference that businesses outside the United States should establish their position before those dates is ours, and it is a judgement rather than a reported fact.\n\nOn Nigeria’s monthly inflation, which this edition leans on hardest. One month is not a trend, November carries festive demand, and the bureau has flagged that base effects from its rebasing distort month-to-month comparison. We treat the doubling as a warning and December’s print as the test.",
+      "proveWrong": "The carry reading. We treat the Bank of Japan’s third increase as a rising cost under global leverage, with the quiet yen as a missing warning rather than an all-clear. If dollar-yen is still near 161 at the end of January with no stress in leveraged credit, the funding channel is less sensitive than we think and the August 2024 analogy is doing work it has not earned. Nigeria’s deadline. We read the unscheduled auction, the scheduled follow-up and the floated Eurobond as a treasury raising cash against a deadline. The 23 December auction answers it quickly: if it clears below 17.85 per cent and no foreign issue appears by February, this was calendar management and we dramatised it. Nigeria’s monthly inflation. We read 1.10 per cent as the live signal and 13.92 per cent as an average of a disappearing past. If December’s monthly print returns to about 0.4 per cent, November was festive distortion and the annual trend was the honest number. The compute risk. We read remote access entering a licensing regime as a real exposure for businesses building on rented capacity outside the United States. If the defence bill passes without the AI Overwatch language, or the final text exempts commercial cloud access, the warning expires harmlessly and should be withdrawn rather than restated. The cargo distinction. We claim markets price missing cargo rather than threatened capacity. If a confirmed strike on fixed infrastructure, acknowledged by Saudi authorities, moves the price materially, Monday’s one cent was about the credibility of the claimant instead.",
+      "nextMove": [
+        {
+          "who": "Career",
+          "do": "Four central banks spoke last week and three of them raised. The Federal Reserve’s projections imply two more next year, the European Central Bank lifted its 2027 inflation forecast, Japan is at a 31-year high, and four of nine Bank of England members voted for a rise. Whatever currency you are paid in, your employer’s money costs more in 2027, and the next decisions land in February. That changes which argument works in a January pay review, and most reviews are in January. Inflation is the losing argument, because your employer has a number for it and will quote it back at you, and in three of our four markets that number is falling. Replacement cost is the winning argument, because hiring is slow and quitting is rare: American payrolls fell by 6,000 in November, British services firms cut staff again in the same month output rose, and United States weekly jobless claims hit their lowest since 1969. A company reluctant to add to its salary line is also unable to replace you quickly, and those two facts live in the same budget. So spend twenty minutes this week writing down the three things only you currently do, and what breaks in the first month if you stop doing them. That is your case. It is the same case for a nurse, a teacher and a developer, in Lagos, Nairobi, London or New York, and it is the one argument that gets stronger as money gets tighter rather than weaker."
+        },
+        {
+          "who": "Business owners and operators",
+          "do": "You have until early January to find out whether your compute supply is a contract or an assumption. The AI Overwatch Act, attached to a defence bill that failed in the House on 16 December and faces a 3 January deadline, extends chip export oversight to remote access. If you train or serve models on rented capacity, or build on a United States provider’s interface, send your vendor one written question this week: what happens to our contract if remote access to advanced chips becomes licensable, and what is your continuity plan for customers outside the United States and its allies. Ask in writing, because a verbal reassurance from an account manager is worth nothing in a compliance review, and ask before 3 January, because after that the answer stops being commercial and starts being legal. If the answer is vague, price a second provider now rather than in March. If you borrow in naira, the government is outbidding you for every available naira at 17.85 per cent and another trillion-naira auction lands on 23 December. Draw what you need before it does."
+        },
+        {
+          "who": "Investors",
+          "do": "Japanese money reached a 31-year high on Friday and the yen did not move. The signal you would normally watch for a carry unwind did not fire, which means the risk has not gone away, only the warning. So find out, this week, what in your portfolio is funded with borrowed money. That means margin in your own brokerage account first, and then the leverage inside what you own: a property with a mortgage against it, a fund that borrows to amplify returns, a structured note, a yield product in crypto that pays you out of someone else’s borrowing. Japanese rates have risen three times this year and the Bank says it will keep going. Every one of those positions costs more to hold than it did in January, and the currency is not going to tell you when that starts to bite."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bank of England, Monetary Policy Summary and minutes, meeting ending 16 December 2026",
+          "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+        },
+        {
+          "label": "Bank of England, Bank Rate decision, 17 December 2026",
+          "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+        },
+        {
+          "label": "European Central Bank, Lagarde to step down on 7 February 2027, 29 October 2026",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261029~abbb6dc64b.en.html"
+        },
+        {
+          "label": "CNBC, European Central Bank follows Fed with rate hike after surprise UK hold, 17 December 2026",
+          "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+        },
+        {
+          "label": "Nairametrics, Nigeria’s one-year T-bill rate climbs 10bps to 17.85%, highest since January 7, 17 December 2026",
+          "url": "https://nairametrics.com/2026/12/17/nigerias-one-year-t-bill-rate-climbs-10bps-to-17-85-despite-n3-54-trillion-in-bids-highest-since-january-7/"
+        },
+        {
+          "label": "BusinessDay, Fresh N1trn Treasury bill auction highlights domestic funding pressure, December 2026",
+          "url": "https://businessday.ng/business-economy/article/fresh-n1trn-treasury-bill-auction-highlights-domestic-funding-pressure/"
+        },
+        {
+          "label": "TheWill, Inflation falls to 13.92 per cent but monthly price increases accelerate, 15 December 2026",
+          "url": "https://thewillnews.com/inflation-falls-to-13-92-percent-but-monthly-price-increases-accelerate/"
+        },
+        {
+          "label": "TheWill, NGX All-Share Index falls as equity turnover declines, 18 December 2026",
+          "url": "https://thewillnews.com/ngx-all-share-index-falls-0-31-as-equity-turnover-declines-to-1-90bn-shares/"
+        },
+        {
+          "label": "House Armed Services Committee, Rogers’ statement on failed NDAA vote, 16 December 2026",
+          "url": "https://armedservices.house.gov/news/documentsingle.aspx?DocumentID=6797"
+        },
+        {
+          "label": "On The Wire, House votes down the rule for H.R. 11244, 197 to 224, 10 December 2026",
+          "url": "https://onthewire.ai/article/house-votes-down-the-rule-for-h-r-11244-the-us-defence-bill-with-autonomous-weap"
+        },
+        {
+          "label": "NPR, In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia, 17 December 2026",
+          "url": "https://www.npr.org/2026/12/17/lutnick-senate-banking-nvidia-export-controls"
+        },
+        {
+          "label": "Yahoo News, Final 2026 midterm election results, Democrats clinch 56-seat Senate majority",
+          "url": "https://www.yahoo.com/news/politics/article/final-2026-midterm-election-results-democrats-clinch-56-seat-senate-majority-with-peltolas-alaska-win-what-they-can--and-cant--do-next-184618858.html"
+        },
+        {
+          "label": "SmartScope, Bank of Japan raises policy rate to around 1.5% in 7-2 vote, effective 21 December 2026",
+          "url": "https://smartscope.blog/en/blog/bank-japan-raises-policy-rate-around-1-5-2026/"
+        }
+      ]
+    },
+    {
+      "number": null,
       "slug": "priced-for-a-peace",
       "title": "Priced for a Peace",
       "seoTitle": "Priced for a Peace",
