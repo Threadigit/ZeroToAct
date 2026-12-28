@@ -178,17 +178,14 @@
     if (el) sectionObserver.observe(el);
   });
 
-  // ─── CINEMATIC VIDEO MODAL ─────────────────────────
+  // ─── VIDEO MODAL ──────────────────────────────────
   const playBtn = document.getElementById('play-video-btn');
   const videoModal = document.getElementById('video-modal');
   const videoModalClose = document.getElementById('video-modal-close');
   const videoModalOverlay = document.getElementById('video-modal-overlay');
   const videoPlayerContainer = document.getElementById('video-player-container');
 
-  // Video source configuration. Can be configured to:
-  // - type: 'youtube', id: 'YouTubeVideoID', aspectRatio: 'widescreen' | 'portrait'
-  // - type: 'vimeo', id: 'VimeoVideoID', aspectRatio: 'widescreen' | 'portrait'
-  // - type: 'mp4', id: 'https://domain.com/video.mp4', aspectRatio: 'widescreen' | 'portrait'
+  // The film on the homepage. Portrait, because it is cut for phones first.
   const videoSource = {
     type: 'youtube',
     id: 'N4GSZjIPma4',
@@ -260,7 +257,7 @@
   let activeIntent = 'community';
   let lastJoinTrigger = null;
 
-  // Configure your real Formspree form ID
+  // Signups post to Formspree.
   const formspreeUrl = 'https://formspree.io/f/maqkdyjn';
 
   if (joinModal && joinTriggers.length > 0 && joinForm) {
@@ -438,32 +435,25 @@
         })
       };
 
-      const isPlaceholder = formspreeUrl.includes('YOUR_FORM_ID');
-
-      if (isPlaceholder) {
-        console.warn('Formspree is pending configuration. Transitioning to success state for local review.');
-        handleSuccess();
-      } else {
-        fetch(formspreeUrl, {
-          method: 'POST',
-          headers: {
-            'Content-Type': 'application/json',
-            'Accept': 'application/json'
-          },
-          body: JSON.stringify(formData)
+      fetch(formspreeUrl, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Accept': 'application/json'
+        },
+        body: JSON.stringify(formData)
+      })
+        .then(response => {
+          if (!response.ok) {
+            throw new Error('Submission failed');
+          }
+          handleSuccess();
         })
-          .then(response => {
-            if (!response.ok) {
-              throw new Error('Submission failed');
-            }
-            handleSuccess();
-          })
-          .catch(error => {
-            if (joinSubmitBtn) joinSubmitBtn.classList.remove('loading');
-            showError('email', 'We could not submit your details. Please try again.');
-            console.warn('Form submission failed.', error);
-          });
-      }
+        .catch(error => {
+          if (joinSubmitBtn) joinSubmitBtn.classList.remove('loading');
+          showError('email', 'We could not submit your details. Please try again.');
+          console.warn('Form submission failed.', error);
+        });
     });
 
     const showError = (field, msg) => {

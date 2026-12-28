@@ -32,6 +32,178 @@
   "signals": [
     {
       "number": null,
+      "slug": "the-one-thing-they-agreed-on",
+      "title": "The One Thing They Agreed On",
+      "seoTitle": "The One Thing They Agreed On",
+      "seoDesc": "A Congress that could not pass a defence bill for the first time in 65 years passed chip export controls without a single vote against. The law reaches renting chips, not just selling them.",
+      "keywords": [
+        "Export Controls Modernization Act 2026",
+        "S.6088",
+        "remote access chip licence",
+        "cloud computing export control",
+        "Nvidia S&P downgrade",
+        "US China trade truce extension",
+        "Nigeria Treasury bill 17.72",
+        "Strait of Hormuz mine claims"
+      ],
+      "videoId": "3aE3VkUhKsY",
+      "date": "2026-12-27",
+      "theme": "Policy",
+      "headlineClaim": "A week ago four laws on who may buy advanced chips died with America’s defence bill, and had until 3 January to come back. They came back in five days, and unanimously. The same Congress that failed three times in a week to pass a defence bill, breaking a run of 65 consecutive years, agreed on one thing all month, and that one thing was chips. The law reaches further than selling them. It reaches renting them.",
+      "status": "published",
+      "lastTime": {
+        "of": "three-shifts-one-deadline",
+        "said": "That the remote-access language was a real exposure for businesses on rented capacity outside the United States, that Nigeria’s yield rise was a treasury raising cash against a deadline, and that 3 and 10 January were the two dates that would decide the quarter.",
+        "verdict": "Half right",
+        "landed": "The compute warning landed harder than we made it. We said that if the bill passed without the remote-access language, or the final text exempted commercial cloud access, the warning should be withdrawn. Neither happened. A separate act passed both chambers without a vote against, and its text names cloud computing services. We had the mechanism wrong, though: we wrote that the language would either pass inside the fortnight or be rewritten by the incoming Congress, and it was instead lifted out of the defence bill and moved on its own. Nigeria has gone against us on the half that could resolve. We wrote that the 23 December auction would answer it quickly: if it cleared below 17.85 per cent and no foreign issue appeared by February, this was calendar management. It cleared at 17.72. The first condition is met and the second cannot be tested until February, which exposes a fault in how we wrote it: joining two conditions with \"and\" meant the event the test pointed at could not settle it. A test that cannot be resolved by the thing it names is a weaker instrument than one that can. On the dates, 3 January is gone and 10 January is half gone: the trade truce moved to 10 July, and we have found nothing extending the entity-list suspension. And the advice was out by twelve days. We told operators to write to their compute vendor \"before 3 January, because after that the answer stops being commercial and starts being legal.\" The answer became legal on 21 December."
+      },
+      "written": [
+        "A week ago we told you that four laws on who may buy advanced computer chips had died with America’s defence bill, and that they had until 3 January to come back. They came back in five days, and they came back unanimously.",
+        "The Senate passed the Export Controls Modernization Act of 2026 by unanimous consent. The House passed it 331 votes to nothing on Monday 21 December. This is the same Congress that failed three times in a week to pass a defence bill, breaking a run of 65 consecutive years. It agreed on one thing all month, and that one thing was chips.",
+        "The law reaches further than selling chips. It reaches renting them.",
+        "For a year these Signals have mostly tracked prices moving. This week a rule moved, and that outlasts any price in it.",
+        {
+          "h": "Technology: the rule, not the price"
+        },
+        "What passed. Senator Tom Cotton introduced S.6088, the Senate cleared it by unanimous consent with no recorded vote, and the House passed it the following day, 331 to nothing, under suspension of the rules. Congress had moved the provisions out of the defence bill, which carried the principal version of them, after that bill stalled.",
+        "What it does. Three things. Exports of covered advanced chips and chipmaking equipment to China and other countries of concern require a licence from the Bureau of Industry and Security, and Congress gains more oversight of how those licences are issued. Exported advanced chips must carry a means of verifying where they physically are, so diversion can be detected; the mechanism does not have to be built into the chip itself.",
+        "And the third, which is the one almost nobody covered. The Act requires a licence for certain remote access to covered chips. The statutory text defines access to include \"access through a network connection, such as through the internet or a cloud computing service, from a location other than where the covered integrated circuit\" sits. Renting restricted computing power from abroad is now written into law.",
+        "What it does not do yet. The Act leaves the most important number undefined. It directs the Bureau to set the \"aggregate compute threshold\" at which the licence requirement bites, and gives it sixty days from enactment to publish final regulations. The standard of fault is wide: the requirement applies to access on a \"purposeful, knowing, reckless, or negligent basis.\" At least one legal analysis notes the Act does not state clearly how the rule applies to chips located outside the United States. So the obligation exists and the threshold does not. That gap is the whole story for anyone building on somebody else’s hardware.",
+        "Who the statute names, and the word that matters. The licence requirement applies to access by \"at minimum, a person that is located or headquartered in, or the ultimate parent company of which is headquartered in, a country of concern.\" The licensing conditions then require an applicant to give the Under Secretary a list of remote end users located in Belarus, China, Cuba, Iran, Macau, North Korea and Russia, or whose ultimate parent is headquartered in any of them, and require the applicant, consignee and end user to employ \"rigorous know your customer procedures to screen and prevent unauthorized remote access to unauthorized parties.\"",
+        "Nigeria is not on that list. Neither is Kenya, nor the United Kingdom, and we should be exact about what the statute does and does not say: the screening language is a condition attached to these licences, not a free-standing duty on every provider on earth. The exposure for a business outside the United States runs through two words instead. \"At minimum\" sets a floor on whom the regulations must cover, not a ceiling, so the Bureau may draw the circle wider than the statute requires. And a negligence standard is discharged most cheaply by checking everyone harder. Neither of those is a prediction. They are the reasons the next sixty days matter more than the text does.",
+        "Whether it becomes law. It had not been signed when this was written. On 23 December the President told the Wall Street Journal the law would \"likely cause a large-scale trade war, and worse,\" and would not say whether he would sign or veto. On 24 December he told NBC News: \"I think it’s a bill that can cause lots of problems but I’m going to sign it,\" and \"I’m not going to do a veto.\" The sixty-day clock starts at enactment, not at passage.",
+        "What the market did with it. It sold the chips and bought everything else. On Tuesday 22 December the PHLX Semiconductor Index fell 4.6 per cent, Nvidia fell 4.6 per cent to close at $134.93 and AMD fell 5.8 per cent. For the week the semiconductor index fell 4.4 per cent while the technology sector as a whole fell only 0.3 per cent, held up by Apple, Microsoft and security names, and chipmaking equipment makers fell about 9 per cent. The S&P 500 rose 1.8 per cent. Nvidia recovered later in the week and finished roughly flat.",
+        "The same Tuesday, S&P Global Ratings cut Nvidia’s long-term credit rating one notch to AA- from AA with a negative outlook, and moved its view of the company’s management and governance from neutral to moderately negative. It said the fundamentals remain strong but that \"potential export-control violations and ongoing investigations pose downside credit risks.\" Lenders barely reacted: Nvidia holds about $54 billion of cash against $32 billion of long-term debt, and the spread on its 2031 notes widened six basis points. The figure worth remembering from that report is a different one. Nvidia has guaranteed up to $118 billion of its partners’ data centre obligations, and has paid on none of them.",
+        "A ratings agency downgraded the largest chipmaker in the world for governance rather than for money, in the same week Congress wrote its industry’s rules into statute. Those are not two stories.",
+        {
+          "h": "Government: six more months, bought on Wednesday"
+        },
+        "On Wednesday 23 December the Treasury Secretary announced that the United States and China had agreed a six-month extension of the Busan Agreement, taking the trade truce to 10 July 2027. It had been due to expire on 10 January. China’s commerce ministry confirmed it the following day.",
+        "Last week we listed 10 January as one of two dates that would decide the first quarter. It is now a date in July. We were right that it mattered and wrong about what would happen to it, inside forty-eight hours.",
+        "The extension does not settle the thing it looks like it settles, and the reason is in the bargain itself. The truce caps tariffs and keeps Chinese critical minerals flowing; in exchange the United States has refrained from imposing new technology restrictions and China has not blocked rare earth exports. Congress passed new technology restrictions in the same week the truce was extended. Beijing threatened retaliation immediately and was reported to be weighing its response to the chip legislation specifically. So the two governments extended the tariff truce and escalated the technology fight at once, and the thing the United States was trading away is the thing its legislature just did. Anyone reading the extension as a thaw is reading one half of it.",
+        {
+          "h": "Money: Nigeria broke its run, and our call with it"
+        },
+        "On Wednesday 23 December Nigeria’s additional Treasury bill auction cleared the one-year at 17.72 per cent, down 13 basis points from 17.85 the week before. That ends a run of five consecutive increases, and the first half of a test we published last week fires against us. More on that below.",
+        "The detail is worth having, because the rate fell for an unusual reason. The auction drew ₦4.29 trillion of subscriptions against a one trillion naira offer. The one-year alone took ₦4.21 trillion of bids, 98.09 per cent of all subscriptions, and the bank sold ₦1.229 trillion of it. The 91-day and 182-day held at 16.49 and 16.66 per cent. The rate did not fall because the government needed less. It fell because the queue to lend got so long that the government could afford to pay less.",
+        "Across December the central bank raised about ₦6.61 trillion at four auctions against ₦1.94 trillion in November, more than triple, on bids of ₦11.68 trillion.",
+        {
+          "chart": {
+            "form": "line",
+            "title": "What Nigeria pays to borrow for a year",
+            "note": "Seven auctions. Five consecutive increases, then a break, on the longest queue of the year.",
+            "xLabel": "Auction",
+            "unit": "%",
+            "dp": 2,
+            "x": [
+              "28 Oct",
+              "11 Nov",
+              "25 Nov",
+              "2 Dec",
+              "9 Dec",
+              "16 Dec",
+              "23 Dec"
+            ],
+            "series": [
+              {
+                "name": "364-day stop rate",
+                "values": [
+                  15.8,
+                  15.89,
+                  16.6,
+                  16.99,
+                  17.75,
+                  17.85,
+                  17.72
+                ]
+              }
+            ],
+            "source": "DMO and CBN Treasury bill auction results, 28 October to 23 December 2026, as reported."
+          }
+        },
+        "Nigerian equities turned with it. The All Share Index rose 3.59 per cent to 233,915.52, ending five consecutive weekly losses, with most of that in a 3.12 per cent Christmas Eve session. Volume tells you what kind of rally it was: 4.039 billion shares in 133,497 deals, against 1.897 billion shares in 187,637 deals the week before. More shares, fewer deals, over four sessions. The index is still 4.72 per cent lower for December and up 50.32 per cent for the year.",
+        "The naira went the other way, to about 1,399 to the dollar officially against 1,377 a week earlier, and 1,495 on the parallel market. The Kenyan shilling held range-bound near 130.34.",
+        {
+          "h": "The claim the market ignored, again"
+        },
+        "Last week we argued that markets price missing cargo rather than threatened capacity. The week closed with another test of it.",
+        "From Friday 25 December into Saturday, Iran’s navy and the Revolutionary Guards’ navy said that oil tankers had exploded and caught fire after striking naval mines in and around the Strait of Hormuz, with counts that differ between the two services and may overlap. Iran said the vessels had entered restricted areas and imposed restrictions on maritime traffic through the strait.",
+        "The context the counts need. These are not the first such claims. Since 23 November Iran has claimed at least eight or nine tanker mine strikes in or near the strait, and in no case has a single vessel been identified. No owner, insurer or maritime authority has confirmed any of them. United States Central Command says no ship has ever struck a mine while transiting the internationally recognised traffic lanes, and the Treasury Secretary said on 24 December that Iran’s leadership \"is lying when it claims tankers are hitting mines.\" Shipping groups have been reported as saying the vessels were hit by strikes rather than mines.",
+        "Brent closed Christmas Eve at $87.99, down 0.52 per cent on the day, having fallen through the week. Markets were shut when the latest claims landed, so Monday is the test, exactly as it was a fortnight ago. We are not going to make the same call twice. Last time we said a claim was mispriced and it was not. This time we say only what is observable: a month of claims, not one named ship, and a price that fell anyway."
+      ],
+      "method": "Written on 27 December 2026, covering 20 to 26 December.\n\nWe read the Senate-engrossed text of S.6088 in full at the Government Publishing Office. Every phrase quoted from the Act comes from that text rather than from coverage of it: the network-connection definition, the seven named countries, the \"rigorous know your customer\" condition, the \"aggregate compute threshold\", the \"purposeful, knowing, reckless, or negligent\" standard and the words \"at minimum\".\n\nSources give both 19 and 20 December for the Senate’s passage by unanimous consent, so we date it only as preceding the House vote of 331 to nothing on 21 December, which is not in dispute.\n\nMarket levels, the Nigerian auction figures, the currency rates and the Nvidia credit action come from reporting rather than exchange feeds or the ratings report, which we did not read. Nvidia’s weekly close is described as roughly flat rather than given, because the tabulation we have does not reconcile cleanly against the verified Tuesday close of $134.93.\n\nOn the oil price. We give the Christmas Eve settlement of $87.99. One account puts Brent near $91 going into Monday, which we cannot reconcile against that close; if it is right, the market did respond to the latest claims and the observation above is wrong. Monday settles it either way.\n\nOn the Iranian claims. These are statements by Iran’s navy and the Revolutionary Guards’ navy. No independent authority has verified any of them, United States officials dispute the account, and no vessel has been named in any claim since 23 November. We report that the claims were made and that the price fell. We assert nothing about whether any strike occurred.\n\nNo rule covering remote commercial access exists today, the Act had not been signed when we wrote, and the threshold that decides who is caught will be set by regulation. The inference that businesses outside the United States should establish their position before the regulations land is ours, a judgement rather than a reported fact. The graded calls are quoted from the edition published 20 December. We could not confirm the status of the entity-list suspension due to expire on 10 January, and treat it as unresolved rather than extended.",
+      "proveWrong": "The signature. We treat the Act as law in substance. If the President does not sign it by mid-January, or signs it with a statement narrowing the remote-access provision, the sixty-day clock does not start and this edition is premature. The threshold. We read the undefined aggregate-compute threshold, and the words \"at minimum\", as a live risk to businesses buying rented capacity outside the United States. If the Bureau’s final regulations set the threshold high enough to exclude ordinary commercial customers, or confine the rule to persons in countries of concern and no wider, the practical exposure for a Lagos or Nairobi builder is close to nil and we should say so plainly. The chip split. We read the 4.4 per cent fall in the semiconductor index against a 1.8 per cent rise in the S&P as the market pricing a specific regulatory cost. If semis recover that gap within a fortnight with no change to the legislation, the week was thin holiday liquidity and a credit downgrade, not a repricing of the rules. Nigeria’s next auction. One lower print does not make a trend any more than five higher ones did. If January’s auctions clear below 17.72 per cent on similar demand, the December peak was the top and the funding squeeze is over. If they clear higher again, 23 December was a government taking advantage of a long queue rather than a change in conditions. Hormuz. We make no call on the mine claims, and we note that none has named a ship in five weeks. If a vessel is identified and independently confirmed and oil still does not move, the missing-cargo argument we made last week needs rebuilding rather than restating.",
+      "nextMove": [
+        {
+          "who": "Career",
+          "do": "The law lands on providers, not on you, but the first thing any company does with a new statutory duty is tighten its checks on customers. Spend twenty minutes this week writing down which American-hosted artificial intelligence services your work actually depends on, and who in your organisation holds the contract. A teacher using a lesson-planning tool, a nurse running clinical notes through a model, a developer with a coding assistant: all of you are using someone else’s computing power, and within sixty days of the signature there will be a federal rule about who may reach it. Nothing is going to be switched off. What will happen is that procurement and legal teams pause and re-verify, and the people who can already name what they use and why keep working while everyone else waits. There is a second signal worth acting on if you are choosing what to get good at. A Congress that could not pass a defence bill for the first time in 65 years passed this without one dissenting vote in either chamber. Export control is the one area of guaranteed bipartisan momentum in Washington, and the rules get written in the next two months. That is the clearest demand signal of the year for anyone in compliance, trade, logistics, infrastructure or policy, in any of our four markets, because allied governments come under pressure to match."
+        },
+        {
+          "who": "Business owners and operators",
+          "do": "Two specific things, and both are about your own records rather than about the law. First, document what your compute account actually consumes, now, before the Bureau sets its threshold. The Act makes aggregate capacity the trigger and leaves the number to regulation. When that number lands it will be applied to accounts as they stand, and the firms that can show a clean baseline of ordinary commercial usage will be sorted faster than the firms reconstructing it afterwards. This costs you an afternoon and a screenshot of your billing history. Second, check your ownership and your contractors against the statute’s own list: Belarus, China, Cuba, Iran, Macau, North Korea and Russia. The licensing conditions require your provider to hand over a list of remote end users in those places, or whose ultimate parent is headquartered there. If any part of your cap table, your holding structure or your engineering contractors touches one of them, your account stops being a commercial question for your provider and becomes a licensing one. Most Nigerian and Kenyan businesses will find nothing. The ones that find something want to know in January, not in March."
+        },
+        {
+          "who": "Investors",
+          "do": "Technology stopped being one thing this week, and the numbers are unusually clean. In the same four sessions, on the same news: the S&P 500 up 1.8 per cent, the technology sector down 0.3, the semiconductor index down 4.4, and chipmaking equipment down about 9. So find out this week what your technology exposure actually is. A fund labelled technology that holds Apple, Microsoft and security software had a flat week. A fund that holds semiconductors or, worse, semiconductor equipment, had a bad one. Those two things carry the same label in most portfolios and they have now separated on a piece of legislation with sixty days of rule-writing still ahead of it. This is a holdings-page question, not a market view, and it takes ten minutes."
+        }
+      ],
+      "sources": [
+        {
+          "label": "United States Government Publishing Office, S.6088, Export Controls Modernization Act of 2026, engrossed in Senate",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xhtml/BILLS-119s6088es.html"
+        },
+        {
+          "label": "Baker McKenzie, The Export Controls Modernization Act passes Congress, December 2026",
+          "url": "https://sanctionsnews.bakermckenzie.com/the-export-controls-modernization-act-passes-congress-tighter-ai-chip-controls-chip-security-requirements-and-more/"
+        },
+        {
+          "label": "Bock Trade Law, Congress passes the Export Controls Modernization Act of 2026, December 2026",
+          "url": "https://bocktradelaw.com/insights/export-controls-modernization-act-2026/"
+        },
+        {
+          "label": "TechTarget, Congress passes sweeping expansion of AI chip export controls, December 2026",
+          "url": "https://www.techtarget.com/news/senate-passes-sweeping-expansion-of-ai-chip-export-controls/886481/"
+        },
+        {
+          "label": "CNBC, Nvidia credit rating cut by S&P on potential export violations, 22 December 2026",
+          "url": "https://www.cnbc.com/2026/12/22/nvidia-credit-rating-cut-sp-export-controls.html"
+        },
+        {
+          "label": "Reuters, US, China agree to extend trade truce for six months despite chip tensions, 23 December 2026",
+          "url": "https://www.investing.com/news/world-news/us-and-china-agree-on-6month-extension-of-busan-trade-pact-5102970"
+        },
+        {
+          "label": "NBC News, US and China extend trade truce by 6 months in surprise announcement, 23 December 2026",
+          "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200"
+        },
+        {
+          "label": "Nairametrics, CBN raises N6.61 trillion from Treasury bills in December, 25 December 2026",
+          "url": "https://nairametrics.com/2026/12/25/cbn-raises-n6-61-trillion-from-treasury-bills-in-december-more-than-triple-novembers-allotment/"
+        },
+        {
+          "label": "Naija247news, Nigeria’s Treasury bill auction draws N4.29tn in bids as CBN sells N1.28tn, 24 December 2026",
+          "url": "https://naija247news.com/nigerias-treasury-bill-auction-draws-%E2%82%A64-29tn-in-bids-as-cbn-sells-%E2%82%A61-28tn/"
+        },
+        {
+          "label": "Okay News, Nigeria’s one-year Treasury bill rate falls to 17.72%, 24 December 2026",
+          "url": "https://www.okaynews.com/nigeria-treasury-bill-17-72-december-23-2026-auction/"
+        },
+        {
+          "label": "Anadolu Agency, Iran says 5 vessels hit mines in Hormuz in single day, US disputes claim, December 2026",
+          "url": "https://www.aa.com.tr/en/middle-east/iran-says-5-vessels-hit-mines-in-hormuz-in-single-day-us-disputes-claim/4157551"
+        },
+        {
+          "label": "CNBC, US disputes Iran’s claim that oil tankers hit mines in the Strait of Hormuz, December 2026",
+          "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html"
+        },
+        {
+          "label": "Oil and Gas Middle East, Hormuz mines: Iran claims more tankers hit, with no independent confirmation, December 2026",
+          "url": "https://www.oilandgasmiddleeast.com/news/hormuz-mines-iran-tanker-claim"
+        }
+      ]
+    },
+    {
+      "number": null,
       "slug": "three-shifts-one-deadline",
       "title": "Three Shifts, One Deadline",
       "seoTitle": "Three Shifts, One Deadline",

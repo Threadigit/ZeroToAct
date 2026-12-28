@@ -12,8 +12,8 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
 const BASE = 'https://www.zerotoact.com';
 const OG_IMAGE = `${BASE}/og-image-v2.png`;
-// Every edition shared with the same picture, so sixteen different Signals
-// previewed identically. Each now has a card rendered from its own headline.
+// Each edition gets its own share card, rendered from its own headline, so no
+// two previews look alike.
 const ogImagePath = (s) => `/og/${s.slug}.png`;
 const ogImageUrl = (s) => `${BASE}${ogImagePath(s)}`;
 const AUTHOR = {
@@ -79,8 +79,8 @@ const longDate = (iso) =>
     day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC',
   });
 
-// The archive index runs sixteen dates down a column, where the long form is
-// noise. Year is dropped within the current year and kept outside it.
+// The archive index runs every edition's date down a column, where the long
+// form is noise. Year is dropped within the current year and kept outside it.
 const shortDate = (iso) => {
   const d = new Date(iso + 'T12:00:00Z');
   const sameYear = iso.slice(0, 4) === new Date().getUTCFullYear().toString();
