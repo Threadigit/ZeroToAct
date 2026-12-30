@@ -49,7 +49,14 @@ async function toSheet(entry) {
     body: JSON.stringify({ ...entry, receivedAt: new Date().toISOString() })
   });
   if (!r.ok) throw new Error(`sheet responded ${r.status}`);
-  return { name: 'sheet', ok: true };
+
+  // Apps Script answers 200 even when its own code threw, so the status alone
+  // proves nothing. It reports what it managed in the body: row is the record,
+  // welcome is the email to the subscriber, which can fail on its own.
+  let body = {};
+  try { body = await r.json(); } catch { throw new Error('sheet returned no readable result'); }
+  if (!body.row) throw new Error(`sheet did not write the row: ${(body.errors || []).join('; ') || 'no reason given'}`);
+  return { name: 'sheet', ok: true, welcome: !!body.welcome, errors: body.errors || [] };
 }
 
 async function toEmail(entry) {
@@ -99,8 +106,14 @@ module.exports = async (req, res) => {
   const skipped = [];
   results.forEach((r, i) => {
     const name = i === 0 ? 'sheet' : 'email';
-    if (r.status === 'fulfilled' && r.value.ok) accepted.push(name);
-    else if (r.status === 'fulfilled' && r.value.skipped) skipped.push(name);
+    if (r.status === 'fulfilled' && r.value.ok) {
+      accepted.push(name);
+      // The row landing is what makes the signup safe; a welcome email that did
+      // not go is worth knowing about but is not a lost signup.
+      if (name === 'sheet' && entry.intent === 'community' && !r.value.welcome) {
+        console.error('welcome email not sent', JSON.stringify({ email: entry.email, errors: r.value.errors }));
+      }
+    } else if (r.status === 'fulfilled' && r.value.skipped) skipped.push(name);
     else failed.push(`${name}: ${r.reason && r.reason.message}`);
   });
 
