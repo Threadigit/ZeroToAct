@@ -485,7 +485,7 @@
         const successCta = document.getElementById('join-whatsapp-success-btn');
         if (activeIntent === 'brief') {
           if (successTitle) successTitle.textContent = 'You’re on the list';
-          if (successDesc) successDesc.textContent = 'Your first Weekly Signal will be delivered by email.';
+          if (successDesc) successDesc.textContent = 'Your first Weekly Signal arrives by email. Check your inbox, and your spam folder, so you do not miss it.';
           if (successCta) successCta.style.display = 'none';
           if (joinModalClose) joinModalClose.focus();
         } else if (activeIntent === 'summit') {
@@ -494,12 +494,18 @@
           if (successCta) successCta.style.display = 'none';
           if (joinModalClose) joinModalClose.focus();
         } else {
-          if (successTitle) successTitle.textContent = 'Application received';
-          if (successDesc) successDesc.textContent = 'We will review your application and email you with the next step.';
-          if (successCta) successCta.style.display = 'none';
-          if (joinModalClose) joinModalClose.focus();
+          if (successTitle) successTitle.textContent = 'You’re in';
+          if (successDesc) successDesc.textContent = 'Your welcome email is on its way with everything you need. Check your inbox, and your spam folder. You can also join the community right now.';
+          // The welcome email carries the same link. Showing it here means a
+          // signup is never stranded by an email that lands in spam.
+          if (successCta) {
+            successCta.style.removeProperty('display');
+            successCta.focus();
+          } else if (joinModalClose) {
+            joinModalClose.focus();
+          }
         }
-      }, 800); // simulation delay for premium micro-interaction
+      }, 800); // Let the spinner register before the panel swaps.
     };
   }
 
