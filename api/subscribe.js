@@ -40,13 +40,25 @@ function validate(body) {
   return { entry };
 }
 
+// Sheets evaluates any cell that opens with = + - @, so a phone number loses
+// its country code and a description can become a live formula. A leading
+// apostrophe forces text and is consumed on the way in, so it never shows.
+// This belongs here rather than in the Apps Script: it is the boundary where
+// untrusted form input meets a spreadsheet, and it is covered by tests.
+const forSheet = (v) => {
+  const t = String(v == null ? '' : v);
+  return /^[=+\-@\t\r]/.test(t) ? `'${t}` : t;
+};
+
 async function toSheet(entry) {
   const url = process.env.SHEET_WEBHOOK_URL;
   if (!url) return { name: 'sheet', skipped: true };
+  const row = { receivedAt: new Date().toISOString() };
+  for (const [k, v] of Object.entries(entry)) row[k] = forSheet(v);
   const r = await fetch(url, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ ...entry, receivedAt: new Date().toISOString() })
+    body: JSON.stringify(row)
   });
   if (!r.ok) throw new Error(`sheet responded ${r.status}`);
 

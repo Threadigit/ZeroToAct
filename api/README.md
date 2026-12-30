@@ -39,6 +39,14 @@ now driven by the signup itself, so there is no polling trigger, no unread
 state to get out of step, and no third party between a signup and its welcome.
 
 Re-deploy the Apps Script after any edit, or the URL serves the old version.
+Changing the Version dropdown to "New version" is the step that actually
+publishes the code; pressing Deploy without it republishes the old snapshot.
+
+Values are escaped before they reach the sheet, in `forSheet`. Sheets
+evaluates any cell opening with `= + - @`, which stripped the country code off
+every phone number and let a public form write live formulas into the
+spreadsheet. That escaping lives in this repo rather than in the Apps Script
+so it is covered by tests.
 
 Only `community` signups get the welcome email, which is what the Formspree
 version did: its Gmail query filtered on "New submission from community".
