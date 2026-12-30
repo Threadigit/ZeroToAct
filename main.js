@@ -257,8 +257,8 @@
   let activeIntent = 'community';
   let lastJoinTrigger = null;
 
-  // Signups post to Formspree.
-  const formspreeUrl = 'https://formspree.io/f/maqkdyjn';
+  // Signups post to our own endpoint, which records them and notifies us.
+  const signupUrl = '/api/subscribe';
 
   if (joinModal && joinTriggers.length > 0 && joinForm) {
     const openJoinModal = (e) => {
@@ -435,7 +435,7 @@
         })
       };
 
-      fetch(formspreeUrl, {
+      fetch(signupUrl, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -444,14 +444,18 @@
         body: JSON.stringify(formData)
       })
         .then(response => {
-          if (!response.ok) {
-            throw new Error('Submission failed');
+          if (response.ok) {
+            handleSuccess();
+            return;
           }
-          handleSuccess();
+          // The endpoint explains what it rejected; show that rather than a shrug.
+          return response.json()
+            .catch(() => ({}))
+            .then(detail => { throw new Error(detail.error || ''); });
         })
         .catch(error => {
           if (joinSubmitBtn) joinSubmitBtn.classList.remove('loading');
-          showError('email', 'We could not submit your details. Please try again.');
+          showError('email', (error && error.message) || 'We could not submit your details. Please try again.');
           console.warn('Form submission failed.', error);
         });
     });
