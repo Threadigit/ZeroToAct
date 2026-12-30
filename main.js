@@ -496,10 +496,10 @@
         } else {
           if (successTitle) successTitle.textContent = 'You’re in';
           if (successDesc) successDesc.textContent = 'Your welcome email is on its way with everything you need. Check your inbox, and your spam folder. You can also join the community right now.';
-          // The welcome email carries the same link. Showing it here means a
-          // signup is never stranded by an email that lands in spam.
+          // Visible by default in the markup, so it survives a failure in this
+          // branch. The welcome email carries the same link, and a signup
+          // should never be stranded by an email that lands in spam.
           if (successCta) {
-            successCta.style.removeProperty('display');
             successCta.focus();
           } else if (joinModalClose) {
             joinModalClose.focus();
