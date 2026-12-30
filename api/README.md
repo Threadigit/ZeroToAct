@@ -27,26 +27,21 @@ Either destination works on its own. Configure one and the other is skipped
 with a warning in the log; configure both and a failure on one still records
 the signup.
 
-## The sheet
+## The sheet and the welcome email
 
-Create a sheet with a header row: `receivedAt, intent, email, name, phone,
-description`. Then Extensions → Apps Script, paste this, Deploy → New
-deployment → Web app, execute as yourself, access "Anyone". Copy the web app
-URL into `SHEET_WEBHOOK_URL`.
+Both live in the "ZeroToAct Onboarding" Apps Script project. Its `doPost`
+appends the row and sends the welcome email in the same request.
 
-```js
-function doPost(e) {
-  var d = JSON.parse(e.postData.contents);
-  SpreadsheetApp.getActiveSheet().appendRow([
-    d.receivedAt || new Date().toISOString(),
-    d.intent || '', d.email || '', d.name || '', d.phone || '', d.description || ''
-  ]);
-  return ContentService.createTextOutput(JSON.stringify({ ok: true }))
-    .setMimeType(ContentService.MimeType.JSON);
-}
-```
+The welcome email used to work by polling Gmail for unread Formspree
+notifications and replying to whatever address was in the Reply-To header.
+That broke the moment Formspree stopped sending, and it broke silently. It is
+now driven by the signup itself, so there is no polling trigger, no unread
+state to get out of step, and no third party between a signup and its welcome.
 
 Re-deploy the Apps Script after any edit, or the URL serves the old version.
+
+Only `community` signups get the welcome email, which is what the Formspree
+version did: its Gmail query filtered on "New submission from community".
 
 ## What arrives
 
